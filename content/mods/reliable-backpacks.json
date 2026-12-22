@@ -1,0 +1,23 @@
+{
+  "name": "Reliable Backpacks",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "GVh7zzwG",
+      "slug": "reliable-backpacks",
+      "versionId": "skOPim0O",
+      "versionNumber": "1.10.0-1.21.1-neoforge",
+      "filename": "reliable_backpacks-neoforge-1.21.1-1.10.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/GVh7zzwG/versions/skOPim0O/reliable_backpacks-neoforge-1.21.1-1.10.0.jar",
+      "sha1": "1f3b8ecece008c61f11541b7e9eaba7c71a1ed67",
+      "sha512": "ce9028b5ef23e9c963a09160366ff3989bcc0bf1cfefe4e4a05faea4d00a1422fd7fa253e5d336339f4bb3cb3db218a96ea449668d4fe64b3e71a9a12e561188",
+      "fileSize": 348156
+    }
+  },
+  "dependents": [],
+  "clientSide": "unknown",
+  "serverSide": "unknown"
+}

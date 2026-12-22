@@ -1,0 +1,23 @@
+{
+  "name": "Ixeris",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "p8RJPJIC",
+      "slug": "ixeris",
+      "versionId": "Nj3Fk2Ev",
+      "versionNumber": "4.7.1+1.21.1-neoforge",
+      "filename": "Ixeris-4.7.1+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/p8RJPJIC/versions/Nj3Fk2Ev/Ixeris-4.7.1%2B1.21.1-neoforge.jar",
+      "sha1": "c28fee52da5107796fc837b742dee52081a5d2bf",
+      "sha512": "5d3d46412dcfbbef35d6350b32a701552e47f1e497f99cdebeed54285f0aef62ba3c88721aece8269ddf113b4d456ed6298e3b2d2ebc1ba8dc8b32490daab821",
+      "fileSize": 698734
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

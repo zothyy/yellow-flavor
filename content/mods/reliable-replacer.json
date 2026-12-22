@@ -1,0 +1,23 @@
+{
+  "name": "Reliable Replacer",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "swDAEYpN",
+      "slug": "reliable-replacer",
+      "versionId": "ueDzQMXR",
+      "versionNumber": "1.10.0+1.21.1-neoforge",
+      "filename": "reliable_replacer-1.10.0+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/swDAEYpN/versions/ueDzQMXR/reliable_replacer-1.10.0%2B1.21.1-neoforge.jar",
+      "sha1": "4f8471e505789bda01483577ae24a2ee7aaf941d",
+      "sha512": "331c53acc7b3b544fabab2dadbb00f1332a82937593ffab7ba4c58be23a04fc6093056865444070800fe039798aa3846f3ac571d9a5fec648112675a19dd41df",
+      "fileSize": 176687
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

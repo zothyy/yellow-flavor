@@ -1,0 +1,26 @@
+{
+  "name": "Plasmo Voice",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "1bZhdhsH",
+      "slug": "plasmo-voice",
+      "versionId": "zsguhiB5",
+      "versionNumber": "neoforge-1.21.1-2.2.1",
+      "filename": "plasmovoice-neoforge-1.21.1-2.2.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/1bZhdhsH/versions/zsguhiB5/plasmovoice-neoforge-1.21.1-2.2.1.jar",
+      "sha1": "77f283f2361772805ec5c244580bf0d5cf1de136",
+      "sha512": "9ce46e1b18d26e1330eb2ee282758c95cbade4383f150ea3fc5164a205bdb7122bb61c6b08d86ba2c5de08c3fb1da276c03b1d3d14e3d7db3f4b4b6db69e3738",
+      "fileSize": 14479982
+    }
+  },
+  "dependents": [
+    "K1y8brkJ",
+    "KbXmELYr"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

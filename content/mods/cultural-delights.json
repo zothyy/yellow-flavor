@@ -1,0 +1,23 @@
+{
+  "name": "Cultural Delights",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "YttyNOFA",
+      "slug": "cultural-delights",
+      "versionId": "1KxbKFYC",
+      "versionNumber": "0.19.9-1.21.1",
+      "filename": "culturaldelights-1.21.1-0.19.9.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/YttyNOFA/versions/1KxbKFYC/culturaldelights-1.21.1-0.19.9.jar",
+      "sha1": "f2e221d05bbab579190ff845c427b42210ce6b3b",
+      "sha512": "79c664b471a135a699322b36cf3c646e9c702502c205e828c29cd660406a1054b025061619a6b09e46d08777799d65693e0bd83cfb0b0c37395cbadcd7ca780b",
+      "fileSize": 1007086
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Kerria",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "f0ruQTF7",
+      "slug": "kerria-opt",
+      "versionId": "POBg9RhE",
+      "versionNumber": "1.4.0+1.21.1-neoforge",
+      "filename": "Kerria-1.4.0+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/f0ruQTF7/versions/POBg9RhE/Kerria-1.4.0%2B1.21.1-neoforge.jar",
+      "sha1": "8ce409ce2f2ad5b4bfff4e3ed4e79d6f78495065",
+      "sha512": "669ee3b80f749506cd9ccc406a5986f8c430b2a3b70c109222c7f827f331ba4d453634ba92d36d2f4c49bf8117e2f679b040e37975e520c51681d5715047eb85",
+      "fileSize": 185709
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

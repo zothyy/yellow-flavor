@@ -1,0 +1,25 @@
+{
+  "name": "Sound Physics Remastered",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "qyVF9oeo",
+      "slug": "sound-physics-remastered",
+      "versionId": "FzWntP3D",
+      "versionNumber": "neoforge-1.21.1-1.5.5",
+      "filename": "sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/qyVF9oeo/versions/FzWntP3D/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+      "sha1": "e6e44dad18ace04a0fe7579a54af65a983a9b7bb",
+      "sha512": "970410d5b9eeaf2f821c5656a7ccd546c3bc8f84b914e8f502e7e71d4ee1ab4f527c12e13398508b75cdd78cf4ce457ff751651330c330e344d74c947bdf9567",
+      "fileSize": 207659
+    }
+  },
+  "dependents": [
+    "K1y8brkJ"
+  ],
+  "clientSide": "required",
+  "serverSide": "optional"
+}

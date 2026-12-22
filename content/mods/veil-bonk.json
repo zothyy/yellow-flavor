@@ -1,0 +1,23 @@
+{
+  "name": "Veil Bonk",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "uS8gMGuE",
+      "slug": "veil-bonk",
+      "versionId": "WLqv0cLZ",
+      "versionNumber": "1.21.1-0.3.4",
+      "filename": "veil_bonk-1.21.1-0.3.4-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/uS8gMGuE/versions/WLqv0cLZ/veil_bonk-1.21.1-0.3.4-neoforge.jar",
+      "sha1": "ab7bfabc14a7759ba21b2a348ad184fa2bbb9e26",
+      "sha512": "942f895aab3053d42eb2ecd1a17220785bdeb14285840387e06aa8f4e26c85e0769c67523d93c682249bdc00788085162aeacd06ad778564b3ed7eba35e2db88",
+      "fileSize": 262977
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

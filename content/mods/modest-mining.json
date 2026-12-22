@@ -1,0 +1,23 @@
+{
+  "name": "Modest Mining",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "5QcDoykP",
+      "slug": "modest-mining",
+      "versionId": "K6Xaa2j7",
+      "versionNumber": "1.6.0-1.21.1",
+      "filename": "modestmining-1.21.1-1.6.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/5QcDoykP/versions/K6Xaa2j7/modestmining-1.21.1-1.6.0.jar",
+      "sha1": "7bc0668bfaeab4970d10c14c0dd3e3e8971a3407",
+      "sha512": "835faa9f01218d5bfa01d3ef383ddf5028338d415c9eefa48c364453f5545645efde271d5f2205c687690d90136ce2d3a51b747be7d5b125e2e58a2c04c3c30a",
+      "fileSize": 1343087
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

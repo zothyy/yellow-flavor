@@ -1,0 +1,23 @@
+{
+  "name": "Reliable EMI (REMI)",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "N9WucjHL",
+      "slug": "reliable-emi",
+      "versionId": "S2Tpgv5Q",
+      "versionNumber": "4.10.0-1.21.1-neoforge",
+      "filename": "remi-neoforge-1.21.1-4.10.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/N9WucjHL/versions/S2Tpgv5Q/remi-neoforge-1.21.1-4.10.0.jar",
+      "sha1": "c3f48c4cf44c78413356228a15cf1582608a0a76",
+      "sha512": "be31674aa679e106a652e30ff9f361c32808c98e488dde9099dea46e99c06cf41200ac1b3c79db355a9e46eece7c7ec99cad9f8a7cc4109f9572997e4f719ffd",
+      "fileSize": 326714
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

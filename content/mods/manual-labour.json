@@ -1,0 +1,23 @@
+{
+  "name": "Manual Labour",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "kCbtgaek",
+      "slug": "manual-labour",
+      "versionId": "JxKw4YPs",
+      "versionNumber": "2.8.3-1.21.1",
+      "filename": "manual_labour-1.21.1-2.8.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/kCbtgaek/versions/JxKw4YPs/manual_labour-1.21.1-2.8.3.jar",
+      "sha1": "ae577ae570efaeefef45e3abca5e69d282795792",
+      "sha512": "b361cd551c2c834b5210c9789b44e8331568e42acc84ea5b9ed8f41c02ef5b70f7ef154534e6566dd3073840e1e1ec845137bfaba605117cc48557f1e8376c60",
+      "fileSize": 2416696
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

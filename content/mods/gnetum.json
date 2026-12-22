@@ -1,0 +1,23 @@
+{
+  "name": "Gnetum",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "7MoE34WK",
+      "slug": "gnetum",
+      "versionId": "3WifnKNy",
+      "versionNumber": "3.3.7",
+      "filename": "gnetum-3.3.7.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/7MoE34WK/versions/3WifnKNy/gnetum-3.3.7.jar",
+      "sha1": "c71f592fc679664d497518ca6cb6762460a2426f",
+      "sha512": "15b8007782283b429662e0b4397b6827da5ffde536ab83efbf1fa578bf087968fef6bd0174c76468d955f8782b164f5c04e1becc22dd6012db52c9ce9f376d43",
+      "fileSize": 120890
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

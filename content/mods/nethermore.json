@@ -1,0 +1,23 @@
+{
+  "name": "Nethermore",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "1Za9zwky",
+      "slug": "nethermore",
+      "versionId": "jDWuQ2En",
+      "versionNumber": "1.2.0",
+      "filename": "nethermore-1.2.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/1Za9zwky/versions/jDWuQ2En/nethermore-1.2.0.jar",
+      "sha1": "0ef333f3dd6d0e0fa6101cefc927465bb5b4994b",
+      "sha512": "555f271c44d39a0e9e77f8f4930fe081ae7e63d7cb8c8f18b2a9a11827810577828206382fe09319d17d291be2a6f21cb09486b16d3e764ed1de836676582748",
+      "fileSize": 857256
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

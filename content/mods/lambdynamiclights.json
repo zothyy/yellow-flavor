@@ -1,0 +1,23 @@
+{
+  "name": "LambDynamicLights - Dynamic Lights",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "yBW8D80W",
+      "slug": "lambdynamiclights",
+      "versionId": "bOIG2u1l",
+      "versionNumber": "4.8.12+1.21.1",
+      "filename": "lambdynamiclights-4.8.12+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/yBW8D80W/versions/bOIG2u1l/lambdynamiclights-4.8.12%2B1.21.1.jar",
+      "sha1": "cd1eb6e8f291c73a8ab8c694634348a99b6678f3",
+      "sha512": "53015918a84822896fb86bcd43e0d15c4e8550c157299463f2069b031a04ae41412028f5b57ec42814fd18c694a1735fc1f6ccc9647a00fdcb15033f9e7a0948",
+      "fileSize": 2023379
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}
