@@ -1,0 +1,2424 @@
+{
+  "files": [
+    {
+      "path": "content/datapacks/amplified-nether.json",
+      "sha1": "fb289f297064abdcec2020cc1326389ff52d52af"
+    },
+    {
+      "path": "content/datapacks/angel-islands.json",
+      "sha1": "a42df5b80beaceb2a52b3a92939a23d62ee6e2db"
+    },
+    {
+      "path": "content/datapacks/beds-spawn-phantoms.json",
+      "sha1": "10b76f4b8da262d727a31f750ae92f64c3e68de7"
+    },
+    {
+      "path": "content/mods/alltheleaks.json",
+      "sha1": "1597faff29f9e7f1f15eaf39bb375e50f7b9dbf7"
+    },
+    {
+      "path": "content/mods/alternate-current.json",
+      "sha1": "9da02df59ff0c75fa5e0f5b3882703e9b5187c9f"
+    },
+    {
+      "path": "content/mods/asynclogger.json",
+      "sha1": "2dc690ac717399f86d256e49b500a55ca26eea82"
+    },
+    {
+      "path": "content/mods/asyncparticles.json",
+      "sha1": "cbe46793d137768dedb4fabc53b0bc9a2992fdf3"
+    },
+    {
+      "path": "content/mods/badoptimizations.json",
+      "sha1": "519e43f45b40a4cac8d22c00eb599727fe1a338c"
+    },
+    {
+      "path": "content/mods/better-advanced-tooltips.json",
+      "sha1": "34ee99182c297f32367c48a631d776551415cdde"
+    },
+    {
+      "path": "content/mods/big-walk-controls.json",
+      "sha1": "5cddca313078f57a9f1abded8025549996c9485d"
+    },
+    {
+      "path": "content/mods/biolith.json",
+      "sha1": "c0a176c699a0afb13a79f076ee8146954beb2541"
+    },
+    {
+      "path": "content/mods/blueprint.json",
+      "sha1": "8d7622e90e64849994729af09498864d28f5bb92"
+    },
+    {
+      "path": "content/mods/brute-force-culling-revamped.json",
+      "sha1": "5cac9bc50bfa69d8d72dc0bbc71395536fcf19e5"
+    },
+    {
+      "path": "content/mods/c2me-neoforge.json",
+      "sha1": "1ba00aec2a4c3968b64b76d55df5c3ce63898779"
+    },
+    {
+      "path": "content/mods/caverns-and-chasms.json",
+      "sha1": "ae0df6fa52a58512bc46f5266c59eab94033892f"
+    },
+    {
+      "path": "content/mods/cider-core.json",
+      "sha1": "01f32d604c6aaa64b249802b069afd7646292bc6"
+    },
+    {
+      "path": "content/mods/cloth-config.json",
+      "sha1": "f4217490847c918def6378f1a25044df94d337a9"
+    },
+    {
+      "path": "content/mods/create-aeronautics.json",
+      "sha1": "c2613ffcacebe941514f12501225af78f6efaae2"
+    },
+    {
+      "path": "content/mods/create-diesel-generators.json",
+      "sha1": "63dd9eb79bfea9a4e87fa50c03a90316e24c02ad"
+    },
+    {
+      "path": "content/mods/create-electro-energetics.json",
+      "sha1": "9e33917b1a3df88a2bf15b4f17dffa71eb183647"
+    },
+    {
+      "path": "content/mods/create-extra-casing.json",
+      "sha1": "89177fca3a61fd9af7d1866d7c0b332f3f84afac"
+    },
+    {
+      "path": "content/mods/create-heat-js.json",
+      "sha1": "245437db3b15d9b4b112a1abb3a9cd4f937c4ef6"
+    },
+    {
+      "path": "content/mods/create.json",
+      "sha1": "0f61dd412dffb976b74074d965a8cf1584c6c079"
+    },
+    {
+      "path": "content/mods/creature-feature.json",
+      "sha1": "ed58f0377a9822e69659e680a69efecb5ce7cde4"
+    },
+    {
+      "path": "content/mods/cultural-delights.json",
+      "sha1": "f6a08f5708091cf030536df98a868a4556de65e4"
+    },
+    {
+      "path": "content/mods/declutterui.json",
+      "sha1": "0efb4616220a221861aa979eb44e348e07a995f7"
+    },
+    {
+      "path": "content/mods/emi-ores.json",
+      "sha1": "74f8019f11c366d146e2398de25a61c564290dab"
+    },
+    {
+      "path": "content/mods/emi.json",
+      "sha1": "f0f23e7f43790b4eec1074ebb0fd49756852ae7f"
+    },
+    {
+      "path": "content/mods/entityculling.json",
+      "sha1": "f3d621139457f64f085117f6aea86da775ef15a9"
+    },
+    {
+      "path": "content/mods/experience-obliterator.json",
+      "sha1": "abed960bd66b89083d53cac96a8b39e67a3042d6"
+    },
+    {
+      "path": "content/mods/exposure.json",
+      "sha1": "d376d86db0cd3ab373f2b64ec6b84b115ff02b4c"
+    },
+    {
+      "path": "content/mods/farmers-delight.json",
+      "sha1": "f2bc52203d0dfc16a73a15d91e587e8e2f5bacc6"
+    },
+    {
+      "path": "content/mods/fast-ip-ping.json",
+      "sha1": "9ee303d25820073dc7dc8cd6347155e682b4e15c"
+    },
+    {
+      "path": "content/mods/ferrite-core.json",
+      "sha1": "29f87c9a4280abe96b7c7266488d2d4cf323be15"
+    },
+    {
+      "path": "content/mods/figura.json",
+      "sha1": "7b00e595ef9e6624382319d58abebd31ce9e9fa9"
+    },
+    {
+      "path": "content/mods/forgified-fabric-api.json",
+      "sha1": "36207e68c52968a6be5d582ea75b0877cb44f4dd"
+    },
+    {
+      "path": "content/mods/get-creative.json",
+      "sha1": "3064a372d4b143f2a1884b2d2726a19051b2be1b"
+    },
+    {
+      "path": "content/mods/globalpacks.json",
+      "sha1": "b1cb9fb3d60779aeb112f60af8bb28443627ea97"
+    },
+    {
+      "path": "content/mods/gnetum.json",
+      "sha1": "eff2aa46b410b22a5be51f9997e00a7cd62dd157"
+    },
+    {
+      "path": "content/mods/immediatelyfast.json",
+      "sha1": "75fd9033066564b102e8076c9b7b347c0d1ee7ad"
+    },
+    {
+      "path": "content/mods/immersive-optimization.json",
+      "sha1": "670a64566aef6c0b5c0873ba16cb1bbd6a5177c6"
+    },
+    {
+      "path": "content/mods/ixeris.json",
+      "sha1": "3c788dbc0fe4110eac1da867003494e57b97ba68"
+    },
+    {
+      "path": "content/mods/jade-sable-compat.json",
+      "sha1": "2476c8e94a1596d4aabe3b4660cfa9a2d485fcad"
+    },
+    {
+      "path": "content/mods/jade.json",
+      "sha1": "a842cc1d7f75592e87662ed2754512cc4f6bec5a"
+    },
+    {
+      "path": "content/mods/jasione.json",
+      "sha1": "7faf2d0203a6f5ec847e7bb0ef86a3d49d84c047"
+    },
+    {
+      "path": "content/mods/kerria-opt.json",
+      "sha1": "497111813ba97c7e7a5180fe428369ef03ed001c"
+    },
+    {
+      "path": "content/mods/krypton-fnp.json",
+      "sha1": "76c6d699f407de5a6d75377f766a5a44ed76ba94"
+    },
+    {
+      "path": "content/mods/kubejs-create.json",
+      "sha1": "9e412d3a5c546b7afaf91e015cd3106eecad24b8"
+    },
+    {
+      "path": "content/mods/kubejs-eyejs.json",
+      "sha1": "4e01f86a7b13dab79672418f6767105d2cb82247"
+    },
+    {
+      "path": "content/mods/kubejs.json",
+      "sha1": "49de0cfdcf7aa80c147a0eb21deb393d099e0f8e"
+    },
+    {
+      "path": "content/mods/lambdynamiclights.json",
+      "sha1": "bab8074b711b60c58f93d8151e202b38339698aa"
+    },
+    {
+      "path": "content/mods/lithium.json",
+      "sha1": "51309bafcbab940efe3f2100171a6f673f901d90"
+    },
+    {
+      "path": "content/mods/lootjs.json",
+      "sha1": "ac377036e953455ae738ef2e4965d3b1aa1af893"
+    },
+    {
+      "path": "content/mods/manual-labour.json",
+      "sha1": "27dbbed06c3c530ebceffe5a345869f143c5fb32"
+    },
+    {
+      "path": "content/mods/modelfix.json",
+      "sha1": "74acae6394062dbdf09ce7d5725bfedc497a9494"
+    },
+    {
+      "path": "content/mods/modernfix.json",
+      "sha1": "b736badd55516e3e9c8e26f2e9110d658f362644"
+    },
+    {
+      "path": "content/mods/modest-mining.json",
+      "sha1": "62ebd9f5f00d16c971a1f9292eb86b549856c031"
+    },
+    {
+      "path": "content/mods/modulation.json",
+      "sha1": "6040365148a9a307af88dcf1e12facc995332068"
+    },
+    {
+      "path": "content/mods/moreculling.json",
+      "sha1": "51646bac92d67a45e0680dbecbac070b5aedd7a4"
+    },
+    {
+      "path": "content/mods/morejs.json",
+      "sha1": "de3fb66a9cc6b2e1779dfed291aae1f9d5fcdcd1"
+    },
+    {
+      "path": "content/mods/mouse-tweaks.json",
+      "sha1": "9f6e2f2f1f2d235a51fb654250430398c8283a4f"
+    },
+    {
+      "path": "content/mods/natural-temperature.json",
+      "sha1": "c3b27999fbcc6cfac7861a3fc54aac78cdf8356d"
+    },
+    {
+      "path": "content/mods/nethermore.json",
+      "sha1": "3bf0c51df20a856e88779be65bbd3a873a29d6e0"
+    },
+    {
+      "path": "content/mods/no-chat-reports.json",
+      "sha1": "45dbd694a784f53d50b8672ab94365dd8becf967"
+    },
+    {
+      "path": "content/mods/no-chat-restrictions.json",
+      "sha1": "fb7f06f8c3b81af494c44b94b3388f5bcd39bda3"
+    },
+    {
+      "path": "content/mods/no-f3.json",
+      "sha1": "f6279a12553c4969114ee3da0e65466846463bac"
+    },
+    {
+      "path": "content/mods/no-mans-delight.json",
+      "sha1": "74bf65e1df1a311270bec4262f931d614f909f77"
+    },
+    {
+      "path": "content/mods/no-mans-land.json",
+      "sha1": "6925b2b39279a665b0c9da60131463c11ae51a74"
+    },
+    {
+      "path": "content/mods/not-enough-animations.json",
+      "sha1": "27d7a2ae95f776475bf2dc4b5d9c9629b4356a57"
+    },
+    {
+      "path": "content/mods/packdev-toolkit.json",
+      "sha1": "b4626e36c772542a4f011a977ff29b36fbe9115a"
+    },
+    {
+      "path": "content/mods/packet-fixer.json",
+      "sha1": "3e70a0817b2ce0856233a01ca1123548f2091107"
+    },
+    {
+      "path": "content/mods/personality.json",
+      "sha1": "a214aeb1df9c604c9ef8d306e61369c73beb80bc"
+    },
+    {
+      "path": "content/mods/petrolpark.json",
+      "sha1": "60944820b46e63a5b380b945624574ce35e59bd6"
+    },
+    {
+      "path": "content/mods/plasmo-voice.json",
+      "sha1": "8d2a6a624ceeb46c9e4e8ab1605071a097fef46e"
+    },
+    {
+      "path": "content/mods/platform.json",
+      "sha1": "7e2096d5371caa03bdb4fc0b52ba010305f65d3f"
+    },
+    {
+      "path": "content/mods/pv-addon-soundphysics.json",
+      "sha1": "86d2348cccd51b2768558a3e9940357fc7396a33"
+    },
+    {
+      "path": "content/mods/pv-addon-walkietalkie.json",
+      "sha1": "9a9f5e0f63b2c4f56d68745d46f1a089cce0768f"
+    },
+    {
+      "path": "content/mods/reliable-backpacks.json",
+      "sha1": "99a9fe933f75e73c9ebce76426598f9502050dfd"
+    },
+    {
+      "path": "content/mods/reliable-emi.json",
+      "sha1": "4b461579f26e99dadce6eb0c939f63b6f31784e2"
+    },
+    {
+      "path": "content/mods/reliable-recipes.json",
+      "sha1": "a78f15d2199628ffe2736cf62fd59c3e67e2bc88"
+    },
+    {
+      "path": "content/mods/reliable-remover.json",
+      "sha1": "dbfb4de30df91dc0a223039bbb06853a3c4e01ad"
+    },
+    {
+      "path": "content/mods/reliable-replacer.json",
+      "sha1": "fa6ad646af762a99c91ff7bb1cab9b8aa3286c05"
+    },
+    {
+      "path": "content/mods/rhino.json",
+      "sha1": "585aaaa37c33a14822664d8b927d65cf50ba9257"
+    },
+    {
+      "path": "content/mods/sable.json",
+      "sha1": "9f49f78d24c0cce381bcbfe6e1876f0fb07c35d1"
+    },
+    {
+      "path": "content/mods/servercore.json",
+      "sha1": "2328497721535ee60efb4fd934e0d868e54620d6"
+    },
+    {
+      "path": "content/mods/smart-particles.json",
+      "sha1": "110e7166cb55dffadbb77f732ae4a97d224152f7"
+    },
+    {
+      "path": "content/mods/sodium.json",
+      "sha1": "f1938f0492fde7b932bafbb635c7931bd010b6b4"
+    },
+    {
+      "path": "content/mods/sound-physics-remastered.json",
+      "sha1": "15a0d9c485ad9a4e69e051b022dd5c1b1d7e8601"
+    },
+    {
+      "path": "content/mods/tide.json",
+      "sha1": "f86c1cff7b71f9f4c751ce8d2993aabf9bc58dec"
+    },
+    {
+      "path": "content/mods/tmrv.json",
+      "sha1": "e07768afb9d06ca3fb5d90628e395a5f025bc806"
+    },
+    {
+      "path": "content/mods/tolerable-creepers.json",
+      "sha1": "c03e71f82159dd00c8b9e5bc3cd0039dc40f24ba"
+    },
+    {
+      "path": "content/mods/tt20.json",
+      "sha1": "a98b8829bdb0a4531816d6d54a3e3157ed1dddec"
+    },
+    {
+      "path": "content/mods/vanillabackport.json",
+      "sha1": "523b95a3857a8487bfefd2dd20fa874179d93c36"
+    },
+    {
+      "path": "content/mods/veil-bonk.json",
+      "sha1": "0e1725700382cef56f96a208429bde13ac7a23be"
+    },
+    {
+      "path": "content/mods/veil.json",
+      "sha1": "5f81ff67cd567dd17cb58b3a29f1ac6ef41eea3b"
+    },
+    {
+      "path": "content/mods/yacl.json",
+      "sha1": "98d050c82cd2a23b559e226afb6681f21eb9c077"
+    },
+    {
+      "path": "content/mods/zfastnoise.json",
+      "sha1": "757320931c822e7a1e38edb991436e7f96d9123a"
+    },
+    {
+      "path": "content/resourcepacks/ember-campfires.json",
+      "sha1": "fdfe7968b18d80998ce1d34ce59937a4f522ac16"
+    },
+    {
+      "path": "content/resourcepacks/fluffy-carpets.json",
+      "sha1": "fdd5c7bf064b3b56a037785fb164750efe9f8aa7"
+    },
+    {
+      "path": "content/resourcepacks/gentler-rain-sounds.json",
+      "sha1": "f4b820eca273957c599e4a410d06f104b63c9f35"
+    },
+    {
+      "path": "content/resourcepacks/sun-moon-fusion.json",
+      "sha1": "88123b46e82b14c6c75709e661f9719e5cd2aad0"
+    },
+    {
+      "path": "overrides/config/MouseTweaks.cfg",
+      "sha1": "651b3e4db2d430dc1da3566b2984b264061a6794"
+    },
+    {
+      "path": "overrides/config/NoChatReports/NCR-Client.json",
+      "sha1": "1493c077473fe3f8a2216a24156d6ccab79de39a"
+    },
+    {
+      "path": "overrides/config/NoChatReports/NCR-Common.json",
+      "sha1": "6a83c8b806b818ae23a1976baa52bfc30436206a"
+    },
+    {
+      "path": "overrides/config/NoChatReports/NCR-Encryption.json",
+      "sha1": "c39b7586c81b8b8f81b3a6ea72475ba9e987d8a2"
+    },
+    {
+      "path": "overrides/config/NoChatReports/NCR-ServerPreferences.json",
+      "sha1": "3c04f45c210048b5e722b294dcc0d9f073374160"
+    },
+    {
+      "path": "overrides/config/NoChatReports/README.md",
+      "sha1": "75d98286a0aa3e180708523c8f582a2d23e590b3"
+    },
+    {
+      "path": "overrides/config/NoChatRestrictions.json",
+      "sha1": "7601980d29c859c2acd075e3ea0efaaa7ed9ff78"
+    },
+    {
+      "path": "overrides/config/aeronautics-client.toml",
+      "sha1": "bfeef9cdbcd934c4bbce58f3e25dd303845de5ee"
+    },
+    {
+      "path": "overrides/config/aeronautics-server.toml",
+      "sha1": "427bd55fa8cea09a79f6d00947cbca9944a36dd5"
+    },
+    {
+      "path": "overrides/config/alltheleaks.json",
+      "sha1": "0998feb77ff5864329a9eea9319407421994f051"
+    },
+    {
+      "path": "overrides/config/asynclogger.toml",
+      "sha1": "3b20df1f1a45a050bb0e1418ac1fe364a6b7cc12"
+    },
+    {
+      "path": "overrides/config/asynclogger/default.toml",
+      "sha1": "a4ae3ff993cffd5c89ba8a5a0ca3ce76f92cda9c"
+    },
+    {
+      "path": "overrides/config/asyncparticles/asyncparticles-mixin.properties",
+      "sha1": "c803a24f30164d71e14b6993dd996b66e8f811eb"
+    },
+    {
+      "path": "overrides/config/asyncparticles/asyncparticles.json",
+      "sha1": "80d2d294392846d5622cab12ebcddd11e07e5e05"
+    },
+    {
+      "path": "overrides/config/badoptimizations.txt",
+      "sha1": "aff5e1434dd35e1349ef9ebb6a40148c71e7bab2"
+    },
+    {
+      "path": "overrides/config/better-advanced-tooltips-client.toml",
+      "sha1": "02b1eb43cb55013ca0316287eb7f2f88eaacf4fb"
+    },
+    {
+      "path": "overrides/config/better_log4j_config.xml",
+      "sha1": "2d7b094b121fda19dcb51abeaadf02eb87318ad7"
+    },
+    {
+      "path": "overrides/config/blueprint-client.toml",
+      "sha1": "f233306763deee99f3cbeb5df82cd8a9c7d36948"
+    },
+    {
+      "path": "overrides/config/blueprint-common.toml",
+      "sha1": "4732623baf36bcf3091f3fd2a75f6d989aaeda87"
+    },
+    {
+      "path": "overrides/config/brute_force_culling.json",
+      "sha1": "e67ed2a6f0bb067725089c94800414861051e535"
+    },
+    {
+      "path": "overrides/config/c2me.toml",
+      "sha1": "f6c1e81d3a1820b9a6ac3c86ba6a2d37a376a45f"
+    },
+    {
+      "path": "overrides/config/caverns_and_chasms-client.toml",
+      "sha1": "7c404a68c27b98e64652ce8cc233884b534af3ca"
+    },
+    {
+      "path": "overrides/config/caverns_and_chasms-common.toml",
+      "sha1": "fb88fe1530f56d21c0fb38bbcb2461617b7b5277"
+    },
+    {
+      "path": "overrides/config/consolefilter-common.toml",
+      "sha1": "43dd44eafd73744075f1f3eb91da21a4cf87713e"
+    },
+    {
+      "path": "overrides/config/crawlondemand.json",
+      "sha1": "14bacbd5d42e69ae8cb3c487d425449a3bef9d9e"
+    },
+    {
+      "path": "overrides/config/create-client.toml",
+      "sha1": "498fc51a3ee2b9b97479c5da3761eac070e5be69"
+    },
+    {
+      "path": "overrides/config/create-common.toml",
+      "sha1": "62ed6cc65a2043b7ddc4cb4f7c4f1d42855293de"
+    },
+    {
+      "path": "overrides/config/create-server.toml",
+      "sha1": "440fd52a3691a245ffef990c365b926e60cb89f8"
+    },
+    {
+      "path": "overrides/config/create_extra_casing-common.toml",
+      "sha1": "34582a2826e5b6e27914f8724368b0424321e8c0"
+    },
+    {
+      "path": "overrides/config/createdieselgenerators-client.toml",
+      "sha1": "b0ac64ceeff221915b476c232f4715dd1072232f"
+    },
+    {
+      "path": "overrides/config/createdieselgenerators-common.toml",
+      "sha1": "254f5d4a342e70247ed62a7d980963d07dbe99e4"
+    },
+    {
+      "path": "overrides/config/createdieselgenerators-server.toml",
+      "sha1": "3393fe4b623caf5623e3d6bf5508bd4d584a0547"
+    },
+    {
+      "path": "overrides/config/creaturefeature-client.toml",
+      "sha1": "90e29eef2b2f394ae10f3d30e40cb29737bb4412"
+    },
+    {
+      "path": "overrides/config/creaturefeature-server.toml",
+      "sha1": "3a91e9d8023ddcd93d2a72461ab902d6fd792fd7"
+    },
+    {
+      "path": "overrides/config/declutterui-common.toml",
+      "sha1": "539442c63dd332f232fdcd2f0871d27d59e5d736"
+    },
+    {
+      "path": "overrides/config/electroenergetics-client.toml",
+      "sha1": "ede291e63d566f58e97a291ed1c06e398c4b7b41"
+    },
+    {
+      "path": "overrides/config/electroenergetics-server.toml",
+      "sha1": "4e995a9379d5b9f06753912dab0e6125d06f6004"
+    },
+    {
+      "path": "overrides/config/emi.css",
+      "sha1": "57e63ca1548be195bc1c25395202a4dd1d472f39"
+    },
+    {
+      "path": "overrides/config/emi_loot_config.toml",
+      "sha1": "af94927f4637a91142fc26726aeceda7e8fc4b7e"
+    },
+    {
+      "path": "overrides/config/emi_ores-client.json",
+      "sha1": "47f12bc9d15cdca075a06c5ba8c680a331283099"
+    },
+    {
+      "path": "overrides/config/entityculling.json",
+      "sha1": "71d872172923ba0b593d8654bfd596f9520ddc8b"
+    },
+    {
+      "path": "overrides/config/experience_obliterator.json",
+      "sha1": "b232faac484f52decfc05f4f6d5b32bdf9060bde"
+    },
+    {
+      "path": "overrides/config/exposure-client.toml",
+      "sha1": "26d098ff16aa7fa5421ed77e0d8b046bcecc9387"
+    },
+    {
+      "path": "overrides/config/exposure-common.toml",
+      "sha1": "403cc66232153f39ff35d6c420fbe77d99f61c7f"
+    },
+    {
+      "path": "overrides/config/exposure-server.toml",
+      "sha1": "caf8c717995367850ecee88d695a8807d71f0bad"
+    },
+    {
+      "path": "overrides/config/fabric/indigo-renderer.properties",
+      "sha1": "d8e0503316cf7655b2737380cc07efd2924cf8d9"
+    },
+    {
+      "path": "overrides/config/farmersdelight-client.toml",
+      "sha1": "376d9f84ec76953b4cd907387f4fc55069350250"
+    },
+    {
+      "path": "overrides/config/farmersdelight-common.toml",
+      "sha1": "7600f1899a7704d0cc4f0a81f4694b8c47026bcf"
+    },
+    {
+      "path": "overrides/config/ferritecore-mixin.toml",
+      "sha1": "a8af962ea8f0698377dba96a722ce21dedcde8cc"
+    },
+    {
+      "path": "overrides/config/figura.json",
+      "sha1": "dc0bcfc6c7589241a011f0c34ce298c409f650ff"
+    },
+    {
+      "path": "overrides/config/flywheel-client.toml",
+      "sha1": "186af33b18709c2a60dd27a2619ca585fefc306a"
+    },
+    {
+      "path": "overrides/config/fml.toml",
+      "sha1": "5448b202d300702f6b654b522bbd2c39743702c0"
+    },
+    {
+      "path": "overrides/config/fzzy_config/keybinds.toml",
+      "sha1": "f808afa706d9a4934612b20e1efd513416a0e8f1"
+    },
+    {
+      "path": "overrides/config/galena_hats.json",
+      "sha1": "812a1b5b12d79b7397d09c4722904a772ef0ec42"
+    },
+    {
+      "path": "overrides/config/get_creative-startup.toml",
+      "sha1": "f948bf243755716a4565310c6019be2e0e3f9c68"
+    },
+    {
+      "path": "overrides/config/global_packs.toml",
+      "sha1": "9587e77b1d388801cef80bbde5e968fe0d463b34"
+    },
+    {
+      "path": "overrides/config/gnetum.json",
+      "sha1": "84d4ae44d40034c6bd023afbf77b392525d2af73"
+    },
+    {
+      "path": "overrides/config/grindenchantments/client.json",
+      "sha1": "a07212fba5fdc36380195fbca7a98dc960a0e402"
+    },
+    {
+      "path": "overrides/config/grindenchantments/server.json",
+      "sha1": "31254b153a4b80058f6167eabd0e1c7f6b9e19ff"
+    },
+    {
+      "path": "overrides/config/immediatelyfast.json",
+      "sha1": "9005fdfb4eeaa64cf158b244b263aa5347d03db0"
+    },
+    {
+      "path": "overrides/config/immersive_optimization.json",
+      "sha1": "a6a174dd4020c84c98f0d18a8ffe1c6c245dbcc5"
+    },
+    {
+      "path": "overrides/config/ixeris.toml",
+      "sha1": "b8c007109144f51b3cdc4ce33ffd2fa1d2d270be"
+    },
+    {
+      "path": "overrides/config/jade/hide-blocks.json",
+      "sha1": "a503776a467ca75d97916f99bf665dbf64a521a9"
+    },
+    {
+      "path": "overrides/config/jade/hide-entities.json",
+      "sha1": "ef2152a130cc5ff42903c76e69c3e4279d94b9e7"
+    },
+    {
+      "path": "overrides/config/jade/jade.json",
+      "sha1": "0bae01adcc8b0f368127ee3f4077c6876d7e5104"
+    },
+    {
+      "path": "overrides/config/jade/plugins.json",
+      "sha1": "cee0cef92e4ca59274f29719b2fe47e3a725c370"
+    },
+    {
+      "path": "overrides/config/jade/sort-order.json",
+      "sha1": "93e793655088209f59258ee44ca9e8927b1e5993"
+    },
+    {
+      "path": "overrides/config/jasione.toml",
+      "sha1": "3f5e1d58736e689806eb67138ae643d4869fbadb"
+    },
+    {
+      "path": "overrides/config/jei/blacklist.json",
+      "sha1": "a8a4458dce77bc89e82e71719ad2cc14b2739d39"
+    },
+    {
+      "path": "overrides/config/jei/client/default/jei-client.ini",
+      "sha1": "1cf86d58fe30df29245c6bdeaea7deb3c34869ce"
+    },
+    {
+      "path": "overrides/config/jei/client/default/jei-colors.ini",
+      "sha1": "a0b5388f559355560719adc93408da864a72d3e8"
+    },
+    {
+      "path": "overrides/config/jei/client/default/jei-debug.ini",
+      "sha1": "21114b8d222eb2a62d43404e1496664037119b8d"
+    },
+    {
+      "path": "overrides/config/jei/client/default/jei-mod-id-format.ini",
+      "sha1": "a78ca513a5da04416aff948ed306253b15a2710a"
+    },
+    {
+      "path": "overrides/config/jei/client/recipe-category-sort-order.ini",
+      "sha1": "b2e411d1b8f11615d66a273b4f8d0f9608818de3"
+    },
+    {
+      "path": "overrides/config/jei/server/world/default/jei-server.ini",
+      "sha1": "e8b195526ded143c1666adfab8f11f4015c5c911"
+    },
+    {
+      "path": "overrides/config/kerria.json",
+      "sha1": "e92dc4643a44d69f695a7d890f7d3d5b242ab692"
+    },
+    {
+      "path": "overrides/config/krypton_fnp.yaml",
+      "sha1": "baefba3666c5470f1f445864cd93a06af3efdd86"
+    },
+    {
+      "path": "overrides/config/lambdynlights.toml",
+      "sha1": "a8bb06d6e668b9e678563d77977d5f3731e34959"
+    },
+    {
+      "path": "overrides/config/lithium.properties",
+      "sha1": "38f2993a7d80d0a6a25eb6182bd6898af24a16eb"
+    },
+    {
+      "path": "overrides/config/localizedchat-common.toml",
+      "sha1": "96b2f0d1c6745d706b0ea4a52cb93595c6455541"
+    },
+    {
+      "path": "overrides/config/manual_labour.json",
+      "sha1": "f12f867e9c67732bbb46f83b3135a137550e2c4d"
+    },
+    {
+      "path": "overrides/config/mezz_config/client/default/settings.ini",
+      "sha1": "1f22cd48de02f98b8deda413d9f51a9b520e787c"
+    },
+    {
+      "path": "overrides/config/mixed_litter-startup.toml",
+      "sha1": "2b99a34c0928e628ee8a2c7e4cf12705326e0963"
+    },
+    {
+      "path": "overrides/config/modelfix-client.toml",
+      "sha1": "e5dbd8ee9d534eb28c70b8e56a45baa33f15f1d5"
+    },
+    {
+      "path": "overrides/config/modernfix-common.toml",
+      "sha1": "67d29a1db4c6d7d97b4912e5ef3aae34347d3e38"
+    },
+    {
+      "path": "overrides/config/modernfix-mixins.properties",
+      "sha1": "bdee9ee6cbe15119ae72d734b13b13a99b26ecd4"
+    },
+    {
+      "path": "overrides/config/modestmining-common.toml",
+      "sha1": "88654c6ff0c0f5677325999ddeb1f7966b8f3ee1"
+    },
+    {
+      "path": "overrides/config/modulation.json",
+      "sha1": "4a87c5625b01df2652aa1ba5e48e66a9756c3648"
+    },
+    {
+      "path": "overrides/config/moreculling.toml",
+      "sha1": "0700962f9731f2c9689263e6c25db710668c6df4"
+    },
+    {
+      "path": "overrides/config/naturaltemperature-common.toml",
+      "sha1": "9ce7bd5a09954429f5a91e761062f97ab2f5c9ca"
+    },
+    {
+      "path": "overrides/config/neoforge-client.toml",
+      "sha1": "90754349a7bc416f9242df9a24b821d8beccc15d"
+    },
+    {
+      "path": "overrides/config/neoforge-common.toml",
+      "sha1": "5a9caac83eb118eaf22abc37389f7b743e475fe1"
+    },
+    {
+      "path": "overrides/config/neoforge-server.toml",
+      "sha1": "6e589499975366719134967e8ad049ee10d8caac"
+    },
+    {
+      "path": "overrides/config/nomansland-client.toml",
+      "sha1": "ce1e2c8b1020fe18b6b1a3c1a2d01b98a9fe7bda"
+    },
+    {
+      "path": "overrides/config/nomansland-common.toml",
+      "sha1": "4d58b08c6401e11220f3d767007306f62262d1b1"
+    },
+    {
+      "path": "overrides/config/nomansland-startup.toml",
+      "sha1": "3cadc314a7670122172bb760631912b958c2ed01"
+    },
+    {
+      "path": "overrides/config/notenoughanimations.json",
+      "sha1": "94adfc50f01a8c0719b38b1c55818984ee8831a8"
+    },
+    {
+      "path": "overrides/config/offroad-server.toml",
+      "sha1": "1dc8951f873e490ae81989d878cb8b5101455d49"
+    },
+    {
+      "path": "overrides/config/packdev_toolkit.json",
+      "sha1": "9f398c11292edc43193b8cba128258a0981fd949"
+    },
+    {
+      "path": "overrides/config/packetfixer.properties",
+      "sha1": "a2212b4fd2d47741a5443c62d008c23a80d5f031"
+    },
+    {
+      "path": "overrides/config/peeping_angels-common.toml",
+      "sha1": "ea1a085f56d7437b2909b0f50429617799974b77"
+    },
+    {
+      "path": "overrides/config/personality-client.toml",
+      "sha1": "c05cfda8dc0070acacc250e8e040f2bc2541ec31"
+    },
+    {
+      "path": "overrides/config/personality-common.toml",
+      "sha1": "c319eb62e32d1c1734470312bfb4dde09fa5496a"
+    },
+    {
+      "path": "overrides/config/plasmovoice/.crowdin/cs_cz.json",
+      "sha1": "c0d1f59301e5bcd1e43236f45e7b1a16ad4b4577"
+    },
+    {
+      "path": "overrides/config/plasmovoice/.crowdin/de_de.json",
+      "sha1": "6ae04986d5f00854c3f5dab9325c653c0722977d"
+    },
+    {
+      "path": "overrides/config/plasmovoice/.crowdin/es_es.json",
+      "sha1": "19569b181e1f10a25cb5c55d275f2d3f2f08f937"
+    },
+    {
+      "path": "overrides/config/plasmovoice/.crowdin/fr_fr.json",
+      "sha1": "3cdda912aa1f1ad5d021705a60c0a66ed199a31f"
+    },
+    {
+      "path": "overrides/config/plasmovoice/.crowdin/he_il.json",
+      "sha1": "a64ea367066bbe062924147af464e269deecce7d"
+    },
+    {
+      "path": "overrides/config/plasmovoice/.crowdin/ja_jp.json",
+      "sha1": "fe9d48315b55a28a4b3993434b1d700601a2f8bf"
+    },
+    {
+      "path": "overrides/config/plasmovoice/.crowdin/ko_kr.json",
+      "sha1": "7b8dacf5161244c77a6d844ec48b872caeb5e854"
+    },
+    {
+      "path": "overrides/config/plasmovoice/.crowdin/pl_pl.json",
+      "sha1": "12e6b0a44780b684fa4c8d29b5ddc042286ade6e"
+    },
+    {
+      "path": "overrides/config/plasmovoice/.crowdin/pt_br.json",
+      "sha1": "f78d44db3b5ac4b0cd08f1cedab0e50ede6a154f"
+    },
+    {
+      "path": "overrides/config/plasmovoice/.crowdin/ru_ru.json",
+      "sha1": "5f9d110f281e4661034d92824ed47c94c150e1a4"
+    },
+    {
+      "path": "overrides/config/plasmovoice/.crowdin/sr_sp.json",
+      "sha1": "6644a4958dae938cc1d80e422c3590ff992c6ddd"
+    },
+    {
+      "path": "overrides/config/plasmovoice/.crowdin/timestamp",
+      "sha1": "7ea5d2362f02bc93476a9dd253ea7cc4b83e8afc"
+    },
+    {
+      "path": "overrides/config/plasmovoice/.crowdin/tr_tr.json",
+      "sha1": "7e2674ed9b490f995e35427e56897a4e0a4bdf94"
+    },
+    {
+      "path": "overrides/config/plasmovoice/.crowdin/tt_ru.json",
+      "sha1": "235e7372b8e97bc7506115899513f16eac5b7db8"
+    },
+    {
+      "path": "overrides/config/plasmovoice/.crowdin/uk_ua.json",
+      "sha1": "55260982d64510869541d6ac50d99dd3530e3660"
+    },
+    {
+      "path": "overrides/config/plasmovoice/.crowdin/vi_vn.json",
+      "sha1": "cdd4a7130fc735b3e584e0351a7520a4b9a83927"
+    },
+    {
+      "path": "overrides/config/plasmovoice/.crowdin/zh_cn.json",
+      "sha1": "c17d1fef393f202b41cc700e3513afd42111c5ae"
+    },
+    {
+      "path": "overrides/config/plasmovoice/.crowdin/zh_tw.json",
+      "sha1": "28a03bfb119ec756e0d75f096c393ae47ec14943"
+    },
+    {
+      "path": "overrides/config/plasmovoice/client.toml",
+      "sha1": "2c4fa5f206486d7c5f91cec14317f940576f0ca9"
+    },
+    {
+      "path": "overrides/config/plasmovoice/meta_cache.json",
+      "sha1": "bb797aa195e5c6fc49adb69874de0a0dbd260037"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/config.toml",
+      "sha1": "098c2a1477feca1a53dc1327af399a2bc705fa57"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/.crowdin/cs_cz.toml",
+      "sha1": "2ca95e1947cc56cbaf8343918849d2121fcf583b"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/.crowdin/de_de.toml",
+      "sha1": "9d95a0062f91e824a8d625f3c9f283b458f4b28c"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/.crowdin/es_es.toml",
+      "sha1": "0d8f1562f9de483513b4065385afba00c1c55543"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/.crowdin/fr_fr.toml",
+      "sha1": "98ec2d2f624d3bcbd08d5be38ccb5cf996899ee9"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/.crowdin/he_il.toml",
+      "sha1": "7afbf71d2d22bbf421f632404814e762c331b793"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/.crowdin/ja_jp.toml",
+      "sha1": "80f4f56c06939729970675ac1fb683ff023ddc1d"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/.crowdin/ko_kr.toml",
+      "sha1": "52ab59dfba9942c529835e4816d049cc3adbf8ca"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/.crowdin/pl_pl.toml",
+      "sha1": "35568097482ada46038660dbcfd61b2ebcd5f90e"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/.crowdin/pt_br.toml",
+      "sha1": "2d4f6c8e27856821b83ceb30077a7093f008be2d"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/.crowdin/ru_ru.toml",
+      "sha1": "4f0f87dda4e8da4df060f1176e00a651f1121d92"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/.crowdin/sr_sp.toml",
+      "sha1": "1971671eb0386232ecee3f11ead017e4116d155e"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/.crowdin/timestamp",
+      "sha1": "5d7b83154775410badc28c31ee0f02efb1c07452"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/.crowdin/tr_tr.toml",
+      "sha1": "c73b66518270e1be2e23cc6c3c249ef78c0da589"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/.crowdin/tt_ru.toml",
+      "sha1": "787d63542c4477422d67dd6f3c8089fef99749c5"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/.crowdin/uk_ua.toml",
+      "sha1": "8295d449dbf8ab8a08b4f358c6c0bb5e32b649d7"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/.crowdin/vi_vn.toml",
+      "sha1": "6d78fc18d5ba4c43fc0b2e58da3f96765382b587"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/.crowdin/zh_cn.toml",
+      "sha1": "70be74a407956087edcf725bf51fce857eef0d07"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/.crowdin/zh_tw.toml",
+      "sha1": "c746cf450b185084e15675ce35427e0684b426ca"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/cs_cz.toml",
+      "sha1": "7d83f44357b7c0c13abba6517102244af6cb0cc3"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/de_de.toml",
+      "sha1": "3dcc843533fdbbf020f809a928eaaba5f1093e9c"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/en_us.toml",
+      "sha1": "4a45b87f0c25709382de439bad2181a988652033"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/es_es.toml",
+      "sha1": "ce783516b46c8da21fa4773e91ff87484b13fd5f"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/fr_fr.toml",
+      "sha1": "48b348a32931a9155e53b4501127a6e5db7c672e"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/he_il.toml",
+      "sha1": "ce41ad6f3d493ec9dba6a6fe9b36f6f1503d192c"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/ja_jp.toml",
+      "sha1": "b0ab89bf73180ebe779a58a020caa8053392985f"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/ko_kr.toml",
+      "sha1": "ecf2220e1ec13ebb3624a789d766b44512118d5a"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/pl_pl.toml",
+      "sha1": "10e92cb1c7c34a77cd80f3ad90ee94ee642f5347"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/pt_br.toml",
+      "sha1": "97fa78a86a249f99bdedbfffdf8e256e4d1c77f9"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/ru_ru.toml",
+      "sha1": "9d29ab1ef5a4dc12806589fbe31db4d4908123ec"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/sr_sp.toml",
+      "sha1": "95cac2a83860409b6fb20da3b8d8a1b29c96d2f3"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/tr_tr.toml",
+      "sha1": "85aadea23d31e089ea5d6d129de98ca594454aff"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/tt_ru.toml",
+      "sha1": "afdaa199fb46c3c5277df29031ad90328a487f97"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/uk_ua.toml",
+      "sha1": "4c2c41bf5b4314c218d101f966cff3034862a3b3"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/vi_vn.toml",
+      "sha1": "b1f7020c2f34381d6bbfcc2d366049e70ead06f9"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/zh_cn.toml",
+      "sha1": "cfd4de787ee2cb746864390f182e98f5b8142c58"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/languages/zh_tw.toml",
+      "sha1": "2bb9a6db1c99bf02e8ea85c43e6ecd9affe328e8"
+    },
+    {
+      "path": "overrides/config/plasmovoice/server/voice_mutes.json",
+      "sha1": "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f"
+    },
+    {
+      "path": "overrides/config/ponder-client.toml",
+      "sha1": "deddc6f67e212577af0151dd6e0ddf7830a65d3e"
+    },
+    {
+      "path": "overrides/config/powergrid-client.toml",
+      "sha1": "49de848b853ce11604b2a9e12481325e10e90bc8"
+    },
+    {
+      "path": "overrides/config/powergrid-common.toml",
+      "sha1": "f8f7260f3ccf0fd31dd1a4a51e02a2dbbbdace82"
+    },
+    {
+      "path": "overrides/config/powergrid-server.toml",
+      "sha1": "0a5dab8f316a760c28b7c3834656b43918ef935a"
+    },
+    {
+      "path": "overrides/config/reliable_backpacks.json",
+      "sha1": "9b51526eed078e5e980fcb71c3f624784a0a821d"
+    },
+    {
+      "path": "overrides/config/reliable_recipes.json",
+      "sha1": "e5aac16ed27fb9595de76cdd20e25a9e223152b2"
+    },
+    {
+      "path": "overrides/config/reliable_recipes/recipe_example.json.disabled",
+      "sha1": "0a43e209f514da5904521394375e8ea1ec0d890d"
+    },
+    {
+      "path": "overrides/config/reliable_remover.json",
+      "sha1": "63a44dbbeda56246183a5414f7d28973fb120bfd"
+    },
+    {
+      "path": "overrides/config/reliable_remover/mods/caverns_and_chasms.json",
+      "sha1": "59a9e486cfe2cf6f15a23619f876455638d91c86"
+    },
+    {
+      "path": "overrides/config/reliable_remover/mods/get_creative.json",
+      "sha1": "9d72db6093a88f6ef98496d68853e0a01a2304a6"
+    },
+    {
+      "path": "overrides/config/reliable_remover/mods/manual_labour.json",
+      "sha1": "8e43cd6ad4136f787cfbb7366fc349c8b26947e8"
+    },
+    {
+      "path": "overrides/config/reliable_remover/mods/minecraft.json",
+      "sha1": "53e8acfad8e6fc3bc2e4d3824136c6aa92f295d9"
+    },
+    {
+      "path": "overrides/config/reliable_remover/mods/modestmining.json",
+      "sha1": "e7cf30edbb79143bc221b70c2090e67aea32785e"
+    },
+    {
+      "path": "overrides/config/reliable_remover/mods/slag.json",
+      "sha1": "beaf0e1e153efca468f061b97510ee53cd698a5f"
+    },
+    {
+      "path": "overrides/config/reliable_remover/mods/spicedcider.json",
+      "sha1": "a7f08399dd4ea77fa205f1fcd2c27828e06cae81"
+    },
+    {
+      "path": "overrides/config/reliable_remover/removal.json",
+      "sha1": "785dea45d113319a0ac0040f2b0057b87dcf4d74"
+    },
+    {
+      "path": "overrides/config/reliable_replacer.json",
+      "sha1": "1133f4e856244f84d12c590f7672524cd4f98cb4"
+    },
+    {
+      "path": "overrides/config/reliable_replacer/example_rules.json.disabled",
+      "sha1": "cb1e1b638fdc9a3557de5c3319a3308942b7a27f"
+    },
+    {
+      "path": "overrides/config/reliable_replacer/lava_dim_tears.json",
+      "sha1": "8d934afee0f2c489d191870e8ac7b55a3ecd4e6b"
+    },
+    {
+      "path": "overrides/config/reliable_replacer/oil_spawn_chunks.json",
+      "sha1": "d8fb74c7b74374cc78c7d86b6eb1ea7871e271e0"
+    },
+    {
+      "path": "overrides/config/reliable_replacer/stone_types.json",
+      "sha1": "add36ecb88d940bccbf3a97d800dba3394b62982"
+    },
+    {
+      "path": "overrides/config/reliable_replacer/swapper.json",
+      "sha1": "e975d9157adbb6987c0140ce978943fb775731bb"
+    },
+    {
+      "path": "overrides/config/reliable_replacer/swapper_old.json",
+      "sha1": "5a27f7efa5aa17b6d7c5087fa7e1f495817e9ac0"
+    },
+    {
+      "path": "overrides/config/remi/remi.json",
+      "sha1": "53d6ccd9afcb776558d09d47808b10bee95b621e"
+    },
+    {
+      "path": "overrides/config/roxy-fog.json",
+      "sha1": "6ee0c07df320958c75140627d720862e57956365"
+    },
+    {
+      "path": "overrides/config/sable-client.toml",
+      "sha1": "e8f806b583ccda048e84a0bb6294e01968beea9e"
+    },
+    {
+      "path": "overrides/config/sable-common.toml",
+      "sha1": "00dc7fcbb01ea87c7020307e5481e174977f4d79"
+    },
+    {
+      "path": "overrides/config/sable-server.toml",
+      "sha1": "2ae72c8b6392b27c338bb2392ecf00733f032fe1"
+    },
+    {
+      "path": "overrides/config/sablejade-client.toml",
+      "sha1": "e1e08f16467b8c4fcbf39e97f8dea6c2e14eb787"
+    },
+    {
+      "path": "overrides/config/servercore/config.yml",
+      "sha1": "54d33d1cb3710bad3c2056925fd20838989f6a36"
+    },
+    {
+      "path": "overrides/config/servercore/optimizations.yml",
+      "sha1": "a906c6930e2224ea376c59d91739a6128dab42e6"
+    },
+    {
+      "path": "overrides/config/simulated-client.toml",
+      "sha1": "5ecd38c0dc2dc7245bbbb7ad0187a1196f816d2f"
+    },
+    {
+      "path": "overrides/config/simulated-server.toml",
+      "sha1": "1ab3343ed4a74008ad939c208a2536d7b3e79fe0"
+    },
+    {
+      "path": "overrides/config/slag-common.toml",
+      "sha1": "84fc0e3ee3cfc96db9978aacb719e880b59481b3"
+    },
+    {
+      "path": "overrides/config/slag-server.toml",
+      "sha1": "ec23ccbd526fef6cf3566608499629fdb0b260dd"
+    },
+    {
+      "path": "overrides/config/smart_particles/config.json",
+      "sha1": "00c0bed5197c0773b785b5b6e89762cc37ab2441"
+    },
+    {
+      "path": "overrides/config/sodium-mixins.properties",
+      "sha1": "5455463ee999b945c1cff8ae90f2b705e19fb86c"
+    },
+    {
+      "path": "overrides/config/sodium-options.json",
+      "sha1": "1a9ded4b368f17848f64066ef126937bffb3581d"
+    },
+    {
+      "path": "overrides/config/sound_physics_remastered/occlusion.properties",
+      "sha1": "0c39bc1ec4b2ac839c49d38abbded87f25755eb8"
+    },
+    {
+      "path": "overrides/config/sound_physics_remastered/reflectivity.properties",
+      "sha1": "f535269c4173ed9c499611b9f595befc02d512cf"
+    },
+    {
+      "path": "overrides/config/sound_physics_remastered/sound_rates.properties",
+      "sha1": "0234e323e392b549171ed6c23c4f780f022f12f3"
+    },
+    {
+      "path": "overrides/config/sound_physics_remastered/soundphysics.properties",
+      "sha1": "f19e89b002596ede2b4b5a528ddb12180db6ac93"
+    },
+    {
+      "path": "overrides/config/spicedcider-client.toml",
+      "sha1": "1d38bcb7533edeebab61d3d3ace6cdeecf6518c8"
+    },
+    {
+      "path": "overrides/config/spicedcider-common.toml",
+      "sha1": "384740a7d3a13924af0d6d6ed7ee96ae710b0066"
+    },
+    {
+      "path": "overrides/config/spicedcider-startup.toml",
+      "sha1": "c8871cf97ae6d053b20454853d55a21914865452"
+    },
+    {
+      "path": "overrides/config/strikeafterswing/blacklist.json",
+      "sha1": "cd0d4cc32346750408f7d4f5e78ec9a6e5b79a0d"
+    },
+    {
+      "path": "overrides/config/strikeafterswing/limits.json",
+      "sha1": "e6ae25e24db7a46328088096d60df6f87c5f36f4"
+    },
+    {
+      "path": "overrides/config/strikeafterswing/windup.json",
+      "sha1": "f8125ef878875a1423b5e9230fed6dadbe1ea218"
+    },
+    {
+      "path": "overrides/config/tide/tide_client.json",
+      "sha1": "52faa62f42efd75fbf1a9731a2b849445c84e6c1"
+    },
+    {
+      "path": "overrides/config/tide/tide_server.json",
+      "sha1": "7e01afadde59360389d7f2face337b027242fd0d"
+    },
+    {
+      "path": "overrides/config/tidybinds.toml",
+      "sha1": "5ca11e48c49f532dc893d5d7bfdf1359d72f57ae"
+    },
+    {
+      "path": "overrides/config/tmrv_plugins.json5",
+      "sha1": "68f24615533216a59f235eacff9c238735917277"
+    },
+    {
+      "path": "overrides/config/tolerable_creepers.json",
+      "sha1": "8d614ab149336c5d0af60d8d39bdfb311b8bdfb4"
+    },
+    {
+      "path": "overrides/config/transition.json",
+      "sha1": "8b50cd4b9956dc3443acd38e47f80e23ff7712f5"
+    },
+    {
+      "path": "overrides/config/trender.json",
+      "sha1": "1ecd2edb27bfbc69f24e0cd52d3a22f98bdce8f0"
+    },
+    {
+      "path": "overrides/config/tt20/block_entity_mask.json",
+      "sha1": "748eca32e260f7fab8bf3805a665add7a0108dec"
+    },
+    {
+      "path": "overrides/config/tt20/config.json",
+      "sha1": "898b17dacbcf83b59f4e958a2d2c316a74870788"
+    },
+    {
+      "path": "overrides/config/vanillabackport-client.toml",
+      "sha1": "f07e39fab7c1db9395f2319f6faae44e52d4936e"
+    },
+    {
+      "path": "overrides/config/vanillabackport-common.toml",
+      "sha1": "54eb1b2d854fad0979f06d5cb2ec9b9373972330"
+    },
+    {
+      "path": "overrides/config/voxy-config.json",
+      "sha1": "9cb15da31586ea6836f10f128a1c2d52e4691d99"
+    },
+    {
+      "path": "overrides/config/walkietalkie.toml",
+      "sha1": "059aae7110368884248a38c8bf3d5314de57e14b"
+    },
+    {
+      "path": "overrides/config/wishfulrecipes.json",
+      "sha1": "a2ecb41979d3513b2ad4c84fbcf34c1d6066ad57"
+    },
+    {
+      "path": "overrides/config/yacl.json5",
+      "sha1": "622920f29084efcd3a8d0b2a0ea0756fece182d2"
+    },
+    {
+      "path": "overrides/config/zfastnoise.mixin.properties",
+      "sha1": "2ad85b051f304988f5056dcaac2354593437e24f"
+    },
+    {
+      "path": "overrides/data/fabricDefaultResourcePacks.dat",
+      "sha1": "a3c4a4317e4e7c682d2eff72d0527ee1822167a0"
+    },
+    {
+      "path": "overrides/datapacks/NoSurfaceLava-1.0+1.21-1.21.1/data/minecraft/worldgen/configured_feature/ore_diamond_buried.json",
+      "sha1": "8aff5c10eed2eee240cbd05f038483570e4bd18e"
+    },
+    {
+      "path": "overrides/datapacks/NoSurfaceLava-1.0+1.21-1.21.1/data/minecraft/worldgen/configured_feature/ore_diamond_large.json",
+      "sha1": "c4551a5d564f96828fee384c86718bd04ae5feae"
+    },
+    {
+      "path": "overrides/datapacks/NoSurfaceLava-1.0+1.21-1.21.1/data/minecraft/worldgen/configured_feature/ore_diamond_medium.json",
+      "sha1": "9f1e1692ed358169b56b38930c031c26ef594d5a"
+    },
+    {
+      "path": "overrides/datapacks/NoSurfaceLava-1.0+1.21-1.21.1/data/minecraft/worldgen/configured_feature/ore_diamond_small.json",
+      "sha1": "e48bb313d4bf78b3f6910725f0431d02eab595dd"
+    },
+    {
+      "path": "overrides/datapacks/NoSurfaceLava-1.0+1.21-1.21.1/data/minecraft/worldgen/placed_feature/lake_lava_surface.json",
+      "sha1": "dbb4ca69cf293de56cd038561d893127130b45c3"
+    },
+    {
+      "path": "overrides/datapacks/NoSurfaceLava-1.0+1.21-1.21.1/data/minecraft/worldgen/placed_feature/ore_diamond.json",
+      "sha1": "b97d53865fd20d966053fb20cc17b121ee81bbe2"
+    },
+    {
+      "path": "overrides/datapacks/NoSurfaceLava-1.0+1.21-1.21.1/data/minecraft/worldgen/placed_feature/ore_diamond_buried.json",
+      "sha1": "8a52eb37267d5dff273febe5417d08b4c7b4f6f3"
+    },
+    {
+      "path": "overrides/datapacks/NoSurfaceLava-1.0+1.21-1.21.1/data/minecraft/worldgen/placed_feature/ore_diamond_large.json",
+      "sha1": "eb0c31d30261739fe9547381db5f7fe1fa4a6521"
+    },
+    {
+      "path": "overrides/datapacks/NoSurfaceLava-1.0+1.21-1.21.1/data/minecraft/worldgen/placed_feature/ore_diamond_medium.json",
+      "sha1": "fab67db65fcd707c86ca037ec59893cf06b46801"
+    },
+    {
+      "path": "overrides/datapacks/NoSurfaceLava-1.0+1.21-1.21.1/data/minecraft/worldgen/placed_feature/spring_lava.json",
+      "sha1": "05701b013ec9fe80938486881cc9b3f0111ed888"
+    },
+    {
+      "path": "overrides/datapacks/NoSurfaceLava-1.0+1.21-1.21.1/pack.mcmeta",
+      "sha1": "623a2ab9db2fe22847fb590f9df16425774ea9ea"
+    },
+    {
+      "path": "overrides/datapacks/OreFix/pack.mcmeta",
+      "sha1": "319b347f0de4e799aa2a071b98d9c903a98f4bf9"
+    },
+    {
+      "path": "overrides/datapacks/OreFix/pack.png",
+      "sha1": "02d1c4088f2485ead7fe2a780306a2a218e16755"
+    },
+    {
+      "path": "overrides/defaultconfigs/biolith/general.json",
+      "sha1": "67fc13adf7658431900e6a4a8c686644764dfb1e"
+    },
+    {
+      "path": "overrides/icon.png",
+      "sha1": "33f7d3df931d8095b288e224e96060b5c38244fe"
+    },
+    {
+      "path": "overrides/kubejs/README.txt",
+      "sha1": "3e56c097cd0c5be61b767a9a9ae73ae083d2eca9"
+    },
+    {
+      "path": "overrides/kubejs/assets/caverns_and_chasms/textures/block/chiseled_iron_bricks.png",
+      "sha1": "6b3628fc1ee20154d8b11c7253e11236b30b3b40"
+    },
+    {
+      "path": "overrides/kubejs/assets/caverns_and_chasms/textures/block/rocky_dirt.png",
+      "sha1": "9ae2dca01d57e481b1bedc1ee55fd64dc79bf2a2"
+    },
+    {
+      "path": "overrides/kubejs/assets/caverns_and_chasms/textures/block/spinel_block.png",
+      "sha1": "239f4f782b6520e03096ea1eb496b051f1a16dae"
+    },
+    {
+      "path": "overrides/kubejs/assets/caverns_and_chasms/textures/block/spinel_bricks.png",
+      "sha1": "dd529327d731038e2e309f9fe976071af15d8b13"
+    },
+    {
+      "path": "overrides/kubejs/assets/caverns_and_chasms/textures/block/spinel_lamp.png",
+      "sha1": "19dbe051768bc1f99120c5522167f5bebd575160"
+    },
+    {
+      "path": "overrides/kubejs/assets/caverns_and_chasms/textures/block/spinel_pillar.png",
+      "sha1": "34ca30e4f1fc3f2db799d938694bacf80dc34d4c"
+    },
+    {
+      "path": "overrides/kubejs/assets/caverns_and_chasms/textures/block/spinel_pillar_top.png",
+      "sha1": "e921b87c1e60df8273098c2bd3e069a8fadaf213"
+    },
+    {
+      "path": "overrides/kubejs/assets/caverns_and_chasms/textures/entity/decorated_pot_trim_palettes/spinel.png",
+      "sha1": "e80e5aa90831972eeb57c372fcd1013572711933"
+    },
+    {
+      "path": "overrides/kubejs/assets/caverns_and_chasms/textures/item/spinel.png",
+      "sha1": "837814d37f0a71d3c6f37e3e17a4d8f4d83a84cd"
+    },
+    {
+      "path": "overrides/kubejs/assets/caverns_and_chasms/textures/trims/color_palettes/spinel.png",
+      "sha1": "22169aebd916f36cf35343445c47f7e70d850058"
+    },
+    {
+      "path": "overrides/kubejs/assets/create/textures/block/palettes/bamboo_window.png",
+      "sha1": "fc0eccde0503c9483610d610907c11724798e603"
+    },
+    {
+      "path": "overrides/kubejs/assets/create/textures/block/palettes/bamboo_window_connected.png",
+      "sha1": "6cada245580f26de0173709c8a6ac70c96377026"
+    },
+    {
+      "path": "overrides/kubejs/assets/create/textures/block/palettes/jungle_window.png",
+      "sha1": "59468dc8ee854e24ed2cd4ce68ad3ac0ea4f3f2c"
+    },
+    {
+      "path": "overrides/kubejs/assets/create/textures/block/palettes/jungle_window_connected.png",
+      "sha1": "3118dfdf898b08cdd712512b3a76ea7ee53bf31a"
+    },
+    {
+      "path": "overrides/kubejs/assets/create/textures/block/palettes/stone_types/scoria.png",
+      "sha1": "85ef1d7bf6602621ca2d32eb5289839aec8a3ce5"
+    },
+    {
+      "path": "overrides/kubejs/assets/create_extra_casing/textures/block/red_casing.png",
+      "sha1": "b1179fd13aee004a1bee2df794ba478ae1e6bc55"
+    },
+    {
+      "path": "overrides/kubejs/assets/create_extra_casing/textures/block/red_casing_connected.png",
+      "sha1": "35df3710b871033d1acca4039cf512f376f68c4e"
+    },
+    {
+      "path": "overrides/kubejs/assets/create_extra_casing/textures/block/red_encased_cogwheel_side.png",
+      "sha1": "b322474c09453a2b235ddda48fd72af7f3aa663b"
+    },
+    {
+      "path": "overrides/kubejs/assets/create_extra_casing/textures/block/red_encased_cogwheel_side_connected.png",
+      "sha1": "ef59493651664d1ee80153053b021d5d65a0d477"
+    },
+    {
+      "path": "overrides/kubejs/assets/create_extra_casing/textures/block/red_gearbox.png",
+      "sha1": "00b546469dad8655dde90f812c9c79f8aa0c809b"
+    },
+    {
+      "path": "overrides/kubejs/assets/createmetallurgy/textures/item/graphite_blank_mold.png",
+      "sha1": "0057066cfdb64ab2398b40c06d45e93e94d3f3b1"
+    },
+    {
+      "path": "overrides/kubejs/assets/createmetallurgy/textures/item/graphite_ingot_mold.png",
+      "sha1": "6b646db2cdaf17d61da1f6358086d5158d167e23"
+    },
+    {
+      "path": "overrides/kubejs/assets/createmetallurgy/textures/item/graphite_nugget_mold.png",
+      "sha1": "738280bfd457cb5b8f9f7684e1b25f11aee4d8fb"
+    },
+    {
+      "path": "overrides/kubejs/assets/createmetallurgy/textures/item/graphite_plate_mold.png",
+      "sha1": "8c5a36f60ba7aef9cb93f910c5946a670e028a9e"
+    },
+    {
+      "path": "overrides/kubejs/assets/custommachinery/models/machine/electric_blast_furnace.json",
+      "sha1": "8e124da9839016dad202d0b3c1d7324e8858f831"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/blockstates/brass_casing.json",
+      "sha1": "ac2f8f5e1d556e5c697da95729e82f107b115f09"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/blockstates/copper_coil.json",
+      "sha1": "a52ff6d68e3ba38461d0d27f95423b20912bff69"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/cobbled_blackstone.json",
+      "sha1": "c9176fc94917452fd603317b2b08d0bf4d7b5212"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/cobbled_blackstone_slab.json",
+      "sha1": "b533fdf888b43bdfa278cbec0e6feb0e412b59eb"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/cobbled_blackstone_slab_double.json",
+      "sha1": "c9176fc94917452fd603317b2b08d0bf4d7b5212"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/cobbled_blackstone_slab_top.json",
+      "sha1": "8e488a24bb0c1fb80a08ba3d627de6689c93391a"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/cobbled_blackstone_stairs.json",
+      "sha1": "a783ae8660791f0ca866d0ce59062e3727afd5c3"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/cobbled_blackstone_stairs_inner.json",
+      "sha1": "86d6161a910cad8f076beec66716ed79a6f85ca2"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/cobbled_blackstone_stairs_outer.json",
+      "sha1": "30bb0e81015e1b0c04ebc64f391d3d23c6291d17"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/cobbled_blackstone_wall_inventory.json",
+      "sha1": "20fc3a3797da61051d0dbb0fe3c46a4940b1e3c2"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/cobbled_blackstone_wall_post.json",
+      "sha1": "f2742f202c0f240275d0ce551e3917b8ca2b4bcc"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/cobbled_blackstone_wall_side.json",
+      "sha1": "bd593dc31ae84fba01edd6461ef82829e176bf80"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/cobbled_blackstone_wall_side_tall.json",
+      "sha1": "afa4bd39bda9e86263ddf8858e5c54bbe6639993"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/polished_stone.json",
+      "sha1": "9dca46b2603a93a8b9b1d0d7266a90ee024de09f"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/polished_stone_wall_inventory.json",
+      "sha1": "42287daa1f69395bf5d0e5fc7c18f0517fee4db8"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/polished_stone_wall_post.json",
+      "sha1": "ca384b0f88fbba97077d054df38877a66159c3fc"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/polished_stone_wall_side.json",
+      "sha1": "c525b572f428643ab2e6345dacca327d1de1a2ad"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/polished_stone_wall_side_tall.json",
+      "sha1": "b5c46997e1032f98c390fc43f9cf0c3cfd61b436"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/smooth_stone_stairs.json",
+      "sha1": "51ca8a480877718c154cb673bc68ac25c9e1dc51"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/smooth_stone_stairs_inner.json",
+      "sha1": "0d6e71e277377651c58822439ee0fba5d95aeeb8"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/smooth_stone_stairs_outer.json",
+      "sha1": "90b72de689b1fe7aa593c2940efb9d5328535f64"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/smooth_stone_wall_inventory.json",
+      "sha1": "f4bda3b2f9cef8d218e651a7fb1b592df49c8266"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/smooth_stone_wall_post.json",
+      "sha1": "b767228c65aaf36bffe606e2d7fc50d25e6b5198"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/smooth_stone_wall_side.json",
+      "sha1": "e6eca8eea3a190260a8b2eebf215a8780407785e"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/block/smooth_stone_wall_side_tall.json",
+      "sha1": "9ff16e01b04558b0149a98ded570813b347599b4"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/item/cobbled_blackstone_wall.json",
+      "sha1": "9494c9cb3bfb26ef0142fd961d69eb17f74fae22"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/item/polished_stone_wall.json",
+      "sha1": "9c2f4dfe2a6f272b2a1642810846d90d8f4f1714"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/models/item/smooth_stone_wall.json",
+      "sha1": "e225d00d36ec60ea080b85e332a140c4f2e689a7"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/block/copper_coil_end.png",
+      "sha1": "6d2f42116be381d123756eeffbde531901aee799"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/block/copper_coil_side.png",
+      "sha1": "3bb0a84da2e48c40a1497ce621a3dcc79c66a54b"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/block/electrum_casing.png",
+      "sha1": "675a45a9046d34a347ba7b2536b72e4c06d5994e"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/block/electrum_casing_connected.png",
+      "sha1": "11753579bfcbd04df4910a5d88d1dd38edb881f0"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/block/example_block.png",
+      "sha1": "87f5ec8c26493050fc83543af8d33f2d28a98766"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/block/molten_amethyst/molten_amethyst_flow.png",
+      "sha1": "ef876caf81733840146ed1139806d49164e365fe"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/block/molten_amethyst/molten_amethyst_flow.png.mcmeta",
+      "sha1": "12e4a8093d2cf4d1edf99db861f1681f7e318427"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/block/molten_amethyst/molten_amethyst_still.png",
+      "sha1": "2900d6978ff9e5c7662801e9e287e7e7c2e1532e"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/block/molten_amethyst/molten_amethyst_still.png.mcmeta",
+      "sha1": "b85de4b2735450ed3f4b34ff138ad8970464518d"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/heart_of_ichor.png",
+      "sha1": "057ac052a3a3bb7336eb98922e9d32366ea4039a"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/jam.png",
+      "sha1": "cb62548cabd791067ea6121b467e0c00223c165d"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/ancient/ancient_nugget.png",
+      "sha1": "64ca55d0bf2242f159018e727d84a4fcb458fb01"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/ancient/crushed_ancient_scrap.png",
+      "sha1": "7cd14017f8f769fc55480efa62a86e4dbf6eabea"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/gold/gold_screw.png",
+      "sha1": "61a24a9a6fe9ca01c4719b468e6d4d7991f6feb0"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/gold/gold_wire.png",
+      "sha1": "325e4479eb4dabd73f3535667dd541afaa805d60"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/gold/raw_gold_nugget.png",
+      "sha1": "c23d1e87aa1780b78b6178f2fe738a8ba40d95aa"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/iron/iron_screw.png",
+      "sha1": "61a24a9a6fe9ca01c4719b468e6d4d7991f6feb0"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/iron/raw_iron_nugget.png",
+      "sha1": "b9229f56d8f79759df30f3a91ed0e9ebc8dbd399"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/lead/lead_screw.png",
+      "sha1": "61a24a9a6fe9ca01c4719b468e6d4d7991f6feb0"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/lead/lead_sheet.png",
+      "sha1": "704f781130a17c82bb9d646727c407bef402568e"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/lead/lead_wire.png",
+      "sha1": "325e4479eb4dabd73f3535667dd541afaa805d60"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/lead/raw_lead_nugget.png",
+      "sha1": "64ca55d0bf2242f159018e727d84a4fcb458fb01"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/silver/raw_silver_nugget.png",
+      "sha1": "64ca55d0bf2242f159018e727d84a4fcb458fb01"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/silver/silver_dust.png",
+      "sha1": "f725316a84565a864425002ca1011c267c1cc0af"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/silver/silver_screw.png",
+      "sha1": "61a24a9a6fe9ca01c4719b468e6d4d7991f6feb0"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/silver/silver_sheet.png",
+      "sha1": "c232df3fa62d033dd1028cd8af9044ac3c0a925e"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/silver/silver_wire.png",
+      "sha1": "325e4479eb4dabd73f3535667dd541afaa805d60"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/tin/raw_tin_nugget.png",
+      "sha1": "64ca55d0bf2242f159018e727d84a4fcb458fb01"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/tin/tin_dust.png",
+      "sha1": "8e89fc725b3c170c494ed060679390a7153bdd33"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/tin/tin_screw.png",
+      "sha1": "61a24a9a6fe9ca01c4719b468e6d4d7991f6feb0"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/tin/tin_sheet.png",
+      "sha1": "c232df3fa62d033dd1028cd8af9044ac3c0a925e"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/tin/tin_wire.png",
+      "sha1": "325e4479eb4dabd73f3535667dd541afaa805d60"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/tungsten/raw_tungsten.png",
+      "sha1": "557937ddd17a93b2133a21bb814146612d66390d"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/tungsten/raw_tungsten_nugget.png",
+      "sha1": "64ca55d0bf2242f159018e727d84a4fcb458fb01"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/tungsten/tungsten_screw.png",
+      "sha1": "61a24a9a6fe9ca01c4719b468e6d4d7991f6feb0"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/zinc/raw_zinc_nugget.png",
+      "sha1": "259f75343dde103e1541f12c9883a8a31281b82a"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/zinc/zinc_screw.png",
+      "sha1": "61a24a9a6fe9ca01c4719b468e6d4d7991f6feb0"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/zinc/zinc_sheet.png",
+      "sha1": "c232df3fa62d033dd1028cd8af9044ac3c0a925e"
+    },
+    {
+      "path": "overrides/kubejs/assets/kubejs/textures/item/metals/zinc/zinc_wire.png",
+      "sha1": "325e4479eb4dabd73f3535667dd541afaa805d60"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/lang/en_us.json",
+      "sha1": "e59144964be6017e6104100845af494abe0c1505"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/models/block/blackstone.json",
+      "sha1": "b8edc3096bc224b4faa53f52637e197877f6962c"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/models/block/blackstone_slab.json",
+      "sha1": "5d6f170b77053e04ca94d6d633f352b0331fddac"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/models/block/blackstone_slab_top.json",
+      "sha1": "d425a3ccd981f47cccc8004d89a39bd7ed72f62a"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/models/block/blackstone_stairs.json",
+      "sha1": "140139f4c3109f6b55f738def0ff442fea49880c"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/models/block/blackstone_stairs_inner.json",
+      "sha1": "0c2f0352f7d28b261ddba921a109a25a76071f55"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/models/block/blackstone_stairs_outer.json",
+      "sha1": "58982d1d3e7e9e34746053dbb39fbb224680d764"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/block/bamboo_door_bottom.png",
+      "sha1": "c33586b4f3216ead48117a4f5793a2a52e9a3e75"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/block/bamboo_door_top.png",
+      "sha1": "5103a3307e9bf97eab13f6ade469c44a1df736ae"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/block/bamboo_fence.png",
+      "sha1": "df2f7e5c15bf28865b4ed15eead9977a05043e99"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/block/bamboo_fence_gate.png",
+      "sha1": "8d3efb0e0f62456e7f5a5c299cc51d5a72997c53"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/block/bamboo_fence_gate_particle.png",
+      "sha1": "b9ccff5fea6d05335c7769971449df78da23101b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/block/bamboo_fence_particle.png",
+      "sha1": "b9ccff5fea6d05335c7769971449df78da23101b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/block/bamboo_planks.png",
+      "sha1": "39bb14d02e5b7afa044d2924841f14262de4f574"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/block/bamboo_trapdoor.png",
+      "sha1": "e11f4f689dac5b33b933501fa98f5dd3129c700f"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/block/blackstone.png",
+      "sha1": "610c475abce4e24e5d34b7d6c83ec581355f5b0f"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/block/blackstone_top.png",
+      "sha1": "fc596b0ce30e87bb3369c601cb4da874cc145b67"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/block/granite.png",
+      "sha1": "89915ff0ea210e0ddfc6def087649e665b38ec61"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/block/jungle_door_bottom.png",
+      "sha1": "8b60ad10b81619424d6fa47709c893126456bccd"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/block/jungle_door_top.png",
+      "sha1": "5ed6d25e11305eccd143b9865d677c265275b844"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/block/jungle_log.png",
+      "sha1": "e8fb4bd28792a5a1420a2fbfeb60906ddcd1f8b8"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/block/jungle_log_top.png",
+      "sha1": "91aa40f65c4c5ae8f102efc44d969c7c92765a23"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/block/jungle_planks.png",
+      "sha1": "60d068d2053970cc4d39187871afd76b12f77e73"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/block/jungle_trapdoor.png",
+      "sha1": "856627bfa258a17062f943753d4845e1638b3009"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/block/stripped_bamboo_block.png",
+      "sha1": "fcb632b83b89a12e22a7c17dbc894c7fe4ab3b99"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/block/stripped_bamboo_block_top.png",
+      "sha1": "4d6daa32fca4e338eed6a0ea157b6868a468278a"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/block/stripped_jungle_log.png",
+      "sha1": "375f7f0e4a4bbe9e3f896af43172a144b99099a1"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/block/stripped_jungle_log_top.png",
+      "sha1": "7b0b8bf690497c3e2222c69490ccd613cc5ae27b"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/entity/signs/bamboo.png",
+      "sha1": "a170df2104b93b46a4595ae9b89bd446732b4e37"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/entity/signs/hanging/bamboo.png",
+      "sha1": "eeae6be65c8d7850fa4b35eb5ddad687b6cbe51c"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/entity/signs/hanging/jungle.png",
+      "sha1": "72f7afc56917434efc347d7db4b81529ea75bb52"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/entity/signs/jungle.png",
+      "sha1": "9f4b97203e068e98452de0ed8ad7a19b8370db32"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/hanging_signs/bamboo.png",
+      "sha1": "585f103c96146dd08299f239c606513a49635ada"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/gui/hanging_signs/jungle.png",
+      "sha1": "9e479735d8f217b29f80b4b1f5e6919b0a03a371"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/item/bamboo_door.png",
+      "sha1": "87f95ba151533c576678dad911a6512c172eade6"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/item/bamboo_hanging_sign.png",
+      "sha1": "4292aafd8f5996c9ab5e4af0fa2df6db3752c3cb"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/item/bamboo_sign.png",
+      "sha1": "228d6f4b28c2662161e38582f6ac0a37e5403d89"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/item/flint_and_steel.png",
+      "sha1": "f69e9b2fa63ee8283f83fac66c4a051cb00ecbec"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/item/jungle_door.png",
+      "sha1": "341fd18aa105c40ef50958fba107027b34434029"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/item/jungle_hanging_sign.png",
+      "sha1": "54634aa1e6bcab51e879f0add727dd19c0d07d74"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/item/jungle_sign.png",
+      "sha1": "8e4706d4cdd8d138319688cf9433c2f34c0ed45f"
+    },
+    {
+      "path": "overrides/kubejs/assets/minecraft/textures/item/shears.png",
+      "sha1": "4903da7693e2c72d500961e48ee8c3bc8960f8ec"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/maple/maple_door_bottom.png",
+      "sha1": "4b03d61469221bd7ef7bbbf7082ec35aa1828bf9"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/maple/maple_door_sides.png",
+      "sha1": "5c8a81287bdc1802cab89c7fc8a95640002080fc"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/maple/maple_door_top.png",
+      "sha1": "51a9df4f1171caf7e56f4f109ea4c9ef0b6b50b9"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/maple/maple_log.png",
+      "sha1": "a292b0d0023fd48772b842e4057a1d012217f68b"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/maple/maple_log_top.png",
+      "sha1": "b7616826a3e8b8b6eb74dcd8372434979893fc49"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/maple/maple_planks.png",
+      "sha1": "a329f26399472d56bf6867d9f8213025379b1cfc"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/maple/maple_trapdoor.png",
+      "sha1": "3a49942eda29bc8aa9c11ef5e72d6305ed8dd6c8"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/maple/maple_trapdoor_sides.png",
+      "sha1": "910a09c9e89723fce2c55e7cf280c73cd3c43046"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/maple/stripped_maple_log.png",
+      "sha1": "fe7528b99a609605d5525f8e5420f5b1334572c9"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/maple/stripped_maple_log_top.png",
+      "sha1": "eddbd17d94d03bad249c725272e58d1fb44ea24f"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/maple/trimmed_maple_planks.png",
+      "sha1": "0884d7e74becdd175c6eebf60706016a3d411904"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/maple/trimmed_maple_planks_lower.png",
+      "sha1": "c6f7df439f8392df55162dd5f454e5e6c502298e"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/maple/trimmed_maple_planks_middle.png",
+      "sha1": "2fd4d792cff1786280a8ce3ab6e4ba882706849c"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/maple/trimmed_maple_planks_top.png",
+      "sha1": "afa604c4a16973ce7d0d2a0acb64f82674d52843"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/maple/trimmed_maple_planks_upper.png",
+      "sha1": "29fc7a59729f761241971b112529d50235f21cc0"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/pine/pine_door_bottom.png",
+      "sha1": "18801fa3ac6ad8594a1560446d8de9a97baf150a"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/pine/pine_door_sides.png",
+      "sha1": "b9d7500c84045d9187a06d78eda21ff739563468"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/pine/pine_door_top.png",
+      "sha1": "9d0dbb7c2c85875226b3857fa2027db979760b9a"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/pine/pine_log.png",
+      "sha1": "6a3a6f64c390ac84de9bf58771a7098e8857490d"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/pine/pine_log_top.png",
+      "sha1": "ac812fc4cfac18ac7aca0327537b2d4a910f1824"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/pine/pine_planks.png",
+      "sha1": "73b20311b13af97d2669a3541832bcfc2db19458"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/pine/pine_trapdoor.png",
+      "sha1": "dc966a62e09418e9b41ccce4d9059a7f930821be"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/pine/pine_trapdoor_sides.png",
+      "sha1": "673632843c78622ff44728b62b3b3dde5d504014"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/pine/stripped_pine_log.png",
+      "sha1": "22d0430aebbd89b9c0f67f2d74ed94b2df7bd283"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/pine/stripped_pine_log_top.png",
+      "sha1": "4e15711db58f16a787e6f1df109c08632012097e"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/pine/trimmed_pine_planks.png",
+      "sha1": "b09a97bae3b0c1ce3f6483632dc9fb7de3ce8e4c"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/pine/trimmed_pine_planks_lower.png",
+      "sha1": "e48c4426031da1cd82c1eff9a5327d2d219788be"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/pine/trimmed_pine_planks_middle.png",
+      "sha1": "ae8490612be4bc14e0deec07091a2e95b4dbc42a"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/pine/trimmed_pine_planks_top.png",
+      "sha1": "60383651342b513d5e7ae1db7f1de02e5738e009"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/pine/trimmed_pine_planks_upper.png",
+      "sha1": "37cacb8e0583b721575f18309a1a52a97d38a901"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/vanilla_woods/trimmed_bamboo_planks.png",
+      "sha1": "321660c725ddc42dc3ad2ad346b32cf96ecc1bc3"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/vanilla_woods/trimmed_bamboo_planks_lower.png",
+      "sha1": "3d75c28a45ed9e8e60f90159b04a76f0294cc6f2"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/vanilla_woods/trimmed_bamboo_planks_middle.png",
+      "sha1": "419785771d48a65a581da198a26ab9e0434032dd"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/vanilla_woods/trimmed_bamboo_planks_top.png",
+      "sha1": "6500c4d602fb6c57e5f5c24d8b5ff136716dd65c"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/vanilla_woods/trimmed_bamboo_planks_upper.png",
+      "sha1": "aebd86342925735ae2f3da6473baf94f1895243c"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/vanilla_woods/trimmed_jungle_planks.png",
+      "sha1": "c7801ab2cc9f8382f9d795794c22902981508c9c"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/vanilla_woods/trimmed_jungle_planks_lower.png",
+      "sha1": "7461d49f6064635639af3b4338bdb7bd7190363e"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/vanilla_woods/trimmed_jungle_planks_middle.png",
+      "sha1": "284cc194a49ad099bda7beb215046a18c48c1a5a"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/vanilla_woods/trimmed_jungle_planks_top.png",
+      "sha1": "bc43536715391ab52100ee9d2b9cda9627591430"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/block/vanilla_woods/trimmed_jungle_planks_upper.png",
+      "sha1": "858847f602791350dcf13539a60c5485a7fd1c26"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/entity/signs/hanging/maple.png",
+      "sha1": "55a5fa6c70243a50e040f1939e409f7d7a0e747b"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/entity/signs/hanging/pine.png",
+      "sha1": "f8a0c7b0ed00219bab383cb929a550fbe1279517"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/entity/signs/maple.png",
+      "sha1": "75ffa5647565fb06725f75eec0ab338fdd157220"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/entity/signs/pine.png",
+      "sha1": "bc95afa9cca36fab93b3c3e407860909cb4f45a2"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/gui/hanging_signs/maple.png",
+      "sha1": "380e65303afc3e5a73f991159d79fc505c99b99d"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/gui/hanging_signs/pine.png",
+      "sha1": "c3c95a0daf38b6dac27bd226bae99c0ee5b9fc32"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/item/maple_door.png",
+      "sha1": "6a3dd322e8c9dd383665c1cef9c65df9b1a003f3"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/item/maple_hanging_sign.png",
+      "sha1": "96544ecd34b7bbce7162709d43dda3d2f4155829"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/item/maple_sign.png",
+      "sha1": "2eac0f2d6f59a0e751ec5b739588ab4e7196779e"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/item/pine_door.png",
+      "sha1": "cd49f4d45a3be04a4152c39363c5270f4a31f22f"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/item/pine_hanging_sign.png",
+      "sha1": "d065340cef4f9af3b911f0e77e0ca6ee856c06ba"
+    },
+    {
+      "path": "overrides/kubejs/assets/nomansland/textures/item/pine_sign.png",
+      "sha1": "78d6a66c940cef18103b08ef1295a08274eb1002"
+    },
+    {
+      "path": "overrides/kubejs/assets/supplementaries/item/way_signs/way_sign_jungle.png",
+      "sha1": "adfd0976fde0f56ca635ba527e6a65d08c6cdcb7"
+    },
+    {
+      "path": "overrides/kubejs/assets/supplementaries/textures/block/way_signs/way_sign_jungle.png",
+      "sha1": "25a5610dda05666641adeed1eed398745349d044"
+    },
+    {
+      "path": "overrides/kubejs/client_scripts/main.js",
+      "sha1": "7c3de7ba992037b3ae4fa8a5ac1bc130c5851dc7"
+    },
+    {
+      "path": "overrides/kubejs/config/client.json",
+      "sha1": "18d170bc6daff2b3c297a920cbb0f35d05d04a73"
+    },
+    {
+      "path": "overrides/kubejs/config/common.json",
+      "sha1": "72bc0862d970e44dd5075bef3e74110f69d65a7d"
+    },
+    {
+      "path": "overrides/kubejs/config/web_server.json",
+      "sha1": "a71ee7d31bfa8a2ac10a4ea29f09350444ea13cf"
+    },
+    {
+      "path": "overrides/kubejs/data/minecraft/loot_table/blocks/copper_ore.json",
+      "sha1": "37358900780bc1cc8a48587a72af4e87f63a38df"
+    },
+    {
+      "path": "overrides/kubejs/data/minecraft/loot_table/blocks/deepslate_copper_ore.json",
+      "sha1": "ba82eab24f35af5617e6b62e8764530fed53c4a9"
+    },
+    {
+      "path": "overrides/kubejs/data/minecraft/tags/worldgen/biome/has_structure/pillager_outpost.json",
+      "sha1": "b221ec153f29e62c2cbf6a8c454ed35e266b870a"
+    },
+    {
+      "path": "overrides/kubejs/data/minecraft/tags/worldgen/biome/has_structure/village_desert.json",
+      "sha1": "b221ec153f29e62c2cbf6a8c454ed35e266b870a"
+    },
+    {
+      "path": "overrides/kubejs/data/minecraft/tags/worldgen/biome/has_structure/village_plains.json",
+      "sha1": "b221ec153f29e62c2cbf6a8c454ed35e266b870a"
+    },
+    {
+      "path": "overrides/kubejs/data/minecraft/tags/worldgen/biome/has_structure/village_savanna.json",
+      "sha1": "b221ec153f29e62c2cbf6a8c454ed35e266b870a"
+    },
+    {
+      "path": "overrides/kubejs/data/minecraft/tags/worldgen/biome/has_structure/village_snowy.json",
+      "sha1": "b221ec153f29e62c2cbf6a8c454ed35e266b870a"
+    },
+    {
+      "path": "overrides/kubejs/data/minecraft/tags/worldgen/biome/has_structure/village_taiga.json",
+      "sha1": "b221ec153f29e62c2cbf6a8c454ed35e266b870a"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/beds.js",
+      "sha1": "1437b8a34fd745c2ec04153873b6f207caa754ef"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/campfirecooking.js",
+      "sha1": "887a7756f4c96123b58d1952d02246c357f0fc3f"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/coke.js",
+      "sha1": "4cc20e83d48a704d24552caab9fde798441a4818"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/cooking.js",
+      "sha1": "d3ffb120bbea5710cfa98faa2773af1d4ea11022"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/create.js",
+      "sha1": "68fb8da105df2bd41786fc2c0336bf388622c9af"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/dieselgenerators.js",
+      "sha1": "679cc0c4e0e709f87a6ae1b06a73d73ed945f3e3"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/dimensional_tears_create.js",
+      "sha1": "749de02f339cfa0f701bb7cbddcbf521600bd2a6"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/electroenergetics.js",
+      "sha1": "bca3824ff090c047b18d704b431055e1b168e734"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/ethanol.js",
+      "sha1": "89bcfb17c4df89bddcfe7bc41e38b522d6f9a9e3"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/exploding-wolframite.js",
+      "sha1": "737cb35b4beb12f2c94afc4298cd7259d89587eb"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/eye_of_flames.js",
+      "sha1": "41152bdd6f16fc9ebb66fef6fd2ae57d36e474da"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/farmers_delight.js",
+      "sha1": "d8207a9ad19a1b8893ae0278132fb44b36680d7c"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/fire_aspect_smelting.js",
+      "sha1": "50b86ada4b9833b6cbce892bfa80a14e2576398d"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/forging/t0/forging_t0_armor.js",
+      "sha1": "5655b5ef2780fc2bea68852bd7cea2d050733280"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/forging/t0/forging_t0_tools.js",
+      "sha1": "462da7741c8c931eef54bafd13dd164be54af890"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/forging/t1/forging_t1_armor.js",
+      "sha1": "f6e305462903e125a7d7e3610a31c91b3c83e5a1"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/forging/t1/forging_t1_tools.js",
+      "sha1": "087971c900aa4fb0ec5c592ad90232be2ea3d377"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/hardtack.js",
+      "sha1": "531c29296a99c7661bc35bd63e54f5534b038fb7"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/ingot_recipes.js",
+      "sha1": "b704eafdc50e45a9794582d0aa4f3ea4902c43e4"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/juicing.js",
+      "sha1": "c0cd1de3df967fe658e36a5f0cce1e2775c64529"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/lifeblood.js",
+      "sha1": "5ed23af9a088c9be1735ccf8761d93ca03ceae00"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/lootjs.js",
+      "sha1": "788584f16fad65ec44581240e1b8727f1c0ae6b2"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/lowheated_ore_melting.js",
+      "sha1": "0c6313233b933969fd000427b1aaf073efdccdd3"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/metal.js",
+      "sha1": "6f3392e66ad83c235f922633cbc4b2685d3d266d"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/no_farmland_trampling.js",
+      "sha1": "d8df16160a7ce92b8abe176a2b4fda6e9fc57d33"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/no_nighttime_mobs.js",
+      "sha1": "4ea1ee5979175033ebff4c623641735f588d300d"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/noportals.js",
+      "sha1": "ef0e05a2e9eec311fa7dd8ae45e9ed14e9b4d4d4"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/ore_recipes.js",
+      "sha1": "5f39d159719c4553fc84a736a6a0f3070724fc67"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/removal.js",
+      "sha1": "547e5245b3cb9f7b5ff8ed47f8af655803b1b910"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/replaceInputOutput.js",
+      "sha1": "88b257138ef307a387f6aa910fca5dd85b7b8a80"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/sapling_rework.js",
+      "sha1": "88728c973283e0dfb8a89cb5f089a612155e8a8e"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/scaffolding.js",
+      "sha1": "ef48b6d8832bc221f8dddd7a5fcc9ca669a6baff"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/shaped.js",
+      "sha1": "b076327fbfb9d29451b9c0f2f0ebe2253666cd1d"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/shapeless.js",
+      "sha1": "e29a54353de3af3a7c7c0f7f2b92a5d6c3dca825"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/simpleradio.js",
+      "sha1": "952b132c2002d98fde3ba765c7de2db0f7c4f68f"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/stone_tags.js",
+      "sha1": "0bcbb22915787c100edcd352b00e76dda77ade79"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/sturdy_sheet.js",
+      "sha1": "f41299aff55260a075a052b9f5db6e690740c5f3"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/tags_block.js",
+      "sha1": "69afe86a981dabedbac7ad6aa7ed2adf19903aef"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/tags_item.js",
+      "sha1": "f76d2484412dfe7e05a5fe36616b811432205d5d"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/tin.js",
+      "sha1": "3db6552915941306306aa1ec6dcf29d10aa38f72"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/torch.js",
+      "sha1": "7878688d17dc80a14b31c2850cab6d4c9e14e2f5"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/trades_removal.js",
+      "sha1": "b44eb12fb1eef55bf5b40a422d70a0f37789b049"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/wheat_to_dough.js",
+      "sha1": "8653f32ab828e3852e833d71c7d77e78e94f54c1"
+    },
+    {
+      "path": "overrides/kubejs/server_scripts/wtraders.js",
+      "sha1": "0466a0e0e3cf84031b918ed2176c9615143fdbfd"
+    },
+    {
+      "path": "overrides/kubejs/startup_scripts/block_registry.js",
+      "sha1": "4079cdce0a11e0871f3577e60fbe47412e49fdd9"
+    },
+    {
+      "path": "overrides/kubejs/startup_scripts/fluid_registry.js",
+      "sha1": "22e81d6aaf91571e57e933438ffcf7f637a5cc7c"
+    },
+    {
+      "path": "overrides/kubejs/startup_scripts/heat_levels.js",
+      "sha1": "648f0702886c3b65fae4b0a0bd7b441838371adc"
+    },
+    {
+      "path": "overrides/kubejs/startup_scripts/ingot_registry.js",
+      "sha1": "a5f8b87a60eb2d8803108f180e6eb246eb37627b"
+    },
+    {
+      "path": "overrides/kubejs/startup_scripts/item_registry.js",
+      "sha1": "4783a720b11c64d24db698853c87049a4713fac4"
+    },
+    {
+      "path": "overrides/kubejs/startup_scripts/raw_registry.js",
+      "sha1": "0e0a66ad37faea480d4bf63e0e5c214ca9d7827e"
+    },
+    {
+      "path": "overrides/kubejs/startup_scripts/stone_registry.js",
+      "sha1": "9507229778cd84d8047aac7e03b6909dc4f381a5"
+    },
+    {
+      "path": "overrides/kubejs/unused_scripts/beautifulcarpets.json",
+      "sha1": "94ce116fcc7c6dc7de6227200fea0f53babec659"
+    },
+    {
+      "path": "overrides/kubejs/unused_scripts/data/custommachinery/machine/electric_blast_furnace.json",
+      "sha1": "824b3945ee2a4b149b6149ead77d91bd36f6d63e"
+    },
+    {
+      "path": "overrides/kubejs/unused_scripts/metallurgy-simplify.js",
+      "sha1": "cee51de7e5f211aaee7a7e23b31342e37e41a1d7"
+    },
+    {
+      "path": "overrides/kubejs/unused_scripts/server/ebf_recipes.js",
+      "sha1": "6ead234fde1b4279470a6cb566ce32772554b48e"
+    },
+    {
+      "path": "overrides/kubejs/unused_scripts/server/gem_processing.js",
+      "sha1": "4d87e1bf5810ce4da88125cfdcfbb40f72b1590e"
+    },
+    {
+      "path": "overrides/kubejs/unused_scripts/server/keg_to_basin_fermenting.js",
+      "sha1": "a25d0914b460330ca12844f9931a2fd5d3cb7bd7"
+    },
+    {
+      "path": "overrides/kubejs/unused_scripts/server/stone_melting.js",
+      "sha1": "d1dfffe83510f01d2099b0e773ad621811c393f9"
+    },
+    {
+      "path": "overrides/kubejs/unused_scripts/startup/food.js",
+      "sha1": "d99ecfecedd6b65ae9c96b7348ff9996764d2460"
+    },
+    {
+      "path": "overrides/options.txt",
+      "sha1": "129ce7728e90259a60234555f59a7203b99c2a61"
+    },
+    {
+      "path": "overrides/packweaver.jar",
+      "sha1": "1a353c36e230b309dfaa261e8f4f722275ca4892"
+    },
+    {
+      "path": "overrides/resource_albums.json",
+      "sha1": "e7d939e5d23e8d0babc30f3a534fe74b1e51af42"
+    }
+  ]
+}
